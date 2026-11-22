@@ -1,0 +1,15 @@
+{
+  "title": "Family BBL Tracker",
+  "season": "2026-27",
+  "seriesId": "",
+  "seriesSearch": "Big Bash League",
+  "seasonMatch": "2026",
+  "points": { "win": 2, "tie": 1, "noResult": 1, "loss": 0 },
+  "finalsSpots": 4,
+  "family": [
+    { "name": "Person 1", "team": "Perth Scorchers" },
+    { "name": "Person 2", "team": "Sydney Sixers" },
+    { "name": "Person 3", "team": "Brisbane Heat" },
+    { "name": "Person 4", "team": "Melbourne Stars" }
+  ]
+}

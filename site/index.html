@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Family BBL Tracker</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏏</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header class="top">
+      <div>
+        <h1 id="title">Family BBL Tracker</h1>
+        <p id="season"></p>
+      </div>
+      <div class="meta" id="updated"></div>
+    </header>
+    <div id="banner"></div>
+
+    <section class="grid family" id="family" aria-label="Family teams"></section>
+
+    <section class="grid two">
+      <div class="card">
+        <h2>Ladder <span class="sub" id="ladder-sub"></span></h2>
+        <div class="table-wrap" id="ladder"></div>
+        <p class="note">Top <span id="cut"></span> make the finals. Ties on points split by net run rate (NRR).</p>
+      </div>
+      <div class="card">
+        <h2>Ladder race <span class="sub">points after each game</span></h2>
+        <div id="race"></div>
+      </div>
+    </section>
+
+    <section class="grid two">
+      <div class="card">
+        <h2>Six-o-meter <span class="sub">total sixes hit</span></h2>
+        <div id="sixes"></div>
+      </div>
+      <div class="card">
+        <h2>Season records</h2>
+        <div id="records"></div>
+      </div>
+    </section>
+
+    <h2>Our teams up close</h2>
+    <section class="grid teams" id="teams"></section>
+
+    <section class="grid two">
+      <div class="card">
+        <h2>Coming up</h2>
+        <ul class="matches" id="upcoming"></ul>
+      </div>
+      <div class="card">
+        <h2>Latest results</h2>
+        <ul class="matches" id="results"></ul>
+      </div>
+    </section>
+
+    <footer>
+      Data from CricAPI, refreshed every couple of hours by a GitHub Action. Unofficial family project.
+    </footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+{
+  "generatedAt": "2026-11-22T09:29:06.788Z",
+  "sample": false,
+  "title": "Family BBL Tracker",
+  "season": "2026-27",
+  "seriesName": null,
+  "finalsSpots": 4,
+  "gamesPerTeam": 10,
+  "teams": [
+    {
+      "name": "Adelaide Strikers",
+      "short": "STR",
+      "colour": "#0a7fd1"
+    },
+    {
+      "name": "Brisbane Heat",
+      "short": "HEA",
+      "colour": "#00a9ad"
+    },
+    {
+      "name": "Hobart Hurricanes",
+      "short": "HUR",
+      "colour": "#6a2c91"
+    },
+    {
+      "name": "Melbourne Renegades",
+      "short": "REN",
+      "colour": "#e2231a"
+    },
+    {
+      "name": "Melbourne Stars",
+      "short": "STA",
+      "colour": "#00a651"
+    },
+    {
+      "name": "Perth Scorchers",
+      "short": "SCO",
+      "colour": "#f26522"
+    },
+    {
+      "name": "Sydney Sixers",
+      "short": "SIX",
+      "colour": "#e4007c"
+    },
+    {
+      "name": "Sydney Thunder",
+      "short": "THU",
+      "colour": "#8cbf26"
+    }
+  ],
+  "family": [
+    {
+      "name": "Person 1",
+      "team": "Perth Scorchers",
+      "pos": 6,
+      "pts": 0,
+      "w": 0,
+      "l": 0,
+      "nr": 0,
+      "p": 0,
+      "nrr": 0,
+      "form": [],
+      "next": null
+    },
+    {
+      "name": "Person 2",
+      "team": "Sydney Sixers",
+      "pos": 7,
+      "pts": 0,
+      "w": 0,
+      "l": 0,
+      "nr": 0,
+      "p": 0,
+      "nrr": 0,
+      "form": [],
+      "next": null
+    },
+    {
+      "name": "Person 3",
+      "team": "Brisbane Heat",
+      "pos": 2,
+      "pts": 0,
+      "w": 0,
+      "l": 0,
+      "nr": 0,
+      "p": 0,
+      "nrr": 0,
+      "form": [],
+      "next": null
+    },
+    {
+      "name": "Person 4",
+      "team": "Melbourne Stars",
+      "pos": 5,
+      "pts": 0,
+      "w": 0,
+      "l": 0,
+      "nr": 0,
+      "p": 0,
+      "nrr": 0,
+      "form": [],
+      "next": null
+    }
+  ],
+  "ladder": [
+    {
+      "team": "Adelaide Strikers",
+      "p": 0,
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "nr": 0,
+      "pts": 0,
+      "nrr": 0,
+      "form": [],
+      "race": [],
+      "pos": 1,
+      "owners": []
+    },
+    {
+      "team": "Brisbane Heat",
+      "p": 0,
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "nr": 0,
+      "pts": 0,
+      "nrr": 0,
+      "form": [],
+      "race": [],
+      "pos": 2,
+      "owners": [
+        "Person 3"
+      ]
+    },
+    {
+      "team": "Hobart Hurricanes",
+      "p": 0,
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "nr": 0,
+      "pts": 0,
+      "nrr": 0,
+      "form": [],
+      "race": [],
+      "pos": 3,
+      "owners": []
+    },
+    {
+      "team": "Melbourne Renegades",
+      "p": 0,
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "nr": 0,
+      "pts": 0,
+      "nrr": 0,
+      "form": [],
+      "race": [],
+      "pos": 4,
+      "owners": []
+    },
+    {
+      "team": "Melbourne Stars",
+      "p": 0,
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "nr": 0,
+      "pts": 0,
+      "nrr": 0,
+      "form": [],
+      "race": [],
+      "pos": 5,
+      "owners": [
+        "Person 4"
+      ]
+    },
+    {
+      "team": "Perth Scorchers",
+      "p": 0,
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "nr": 0,
+      "pts": 0,
+      "nrr": 0,
+      "form": [],
+      "race": [],
+      "pos": 6,
+      "owners": [
+        "Person 1"
+      ]
+    },
+    {
+      "team": "Sydney Sixers",
+      "p": 0,
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "nr": 0,
+      "pts": 0,
+      "nrr": 0,
+      "form": [],
+      "race": [],
+      "pos": 7,
+      "owners": [
+        "Person 2"
+      ]
+    },
+    {
+      "team": "Sydney Thunder",
+      "p": 0,
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "nr": 0,
+      "pts": 0,
+      "nrr": 0,
+      "form": [],
+      "race": [],
+      "pos": 8,
+      "owners": []
+    }
+  ],
+  "teamStats": {
+    "Adelaide Strikers": {
+      "sixes": null,
+      "topRuns": null,
+      "topWickets": null,
+      "topSixes": null,
+      "highest": null,
+      "biggestWin": null
+    },
+    "Brisbane Heat": {
+      "sixes": null,
+      "topRuns": null,
+      "topWickets": null,
+      "topSixes": null,
+      "highest": null,
+      "biggestWin": null
+    },
+    "Hobart Hurricanes": {
+      "sixes": null,
+      "topRuns": null,
+      "topWickets": null,
+      "topSixes": null,
+      "highest": null,
+      "biggestWin": null
+    },
+    "Melbourne Renegades": {
+      "sixes": null,
+      "topRuns": null,
+      "topWickets": null,
+      "topSixes": null,
+      "highest": null,
+      "biggestWin": null
+    },
+    "Melbourne Stars": {
+      "sixes": null,
+      "topRuns": null,
+      "topWickets": null,
+      "topSixes": null,
+      "highest": null,
+      "biggestWin": null
+    },
+    "Perth Scorchers": {
+      "sixes": null,
+      "topRuns": null,
+      "topWickets": null,
+      "topSixes": null,
+      "highest": null,
+      "biggestWin": null
+    },
+    "Sydney Sixers": {
+      "sixes": null,
+      "topRuns": null,
+      "topWickets": null,
+      "topSixes": null,
+      "highest": null,
+      "biggestWin": null
+    },
+    "Sydney Thunder": {
+      "sixes": null,
+      "topRuns": null,
+      "topWickets": null,
+      "topSixes": null,
+      "highest": null,
+      "biggestWin": null
+    }
+  },
+  "records": {
+    "highestTotal": null,
+    "lowestAllOut": null,
+    "biggestWinRuns": null,
+    "biggestWinWickets": null,
+    "topScore": null,
+    "bestBowling": null,
+    "mostSixesMatch": null
+  },
+  "upcoming": [],
+  "results": []
+}

@@ -1,0 +1,13 @@
+{
+  "name": "bbl-2026",
+  "private": true,
+  "type": "module",
+  "description": "Family dashboard tracking our Big Bash League teams",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "update": "node scripts/update.mjs",
+    "build": "node scripts/update.mjs --offline",
+    "preview": "node scripts/sample.mjs .preview/cache && node scripts/update.mjs --offline --sample --cache .preview/cache --out .preview/site/data/dashboard.json && cp site/*.html site/*.css site/*.js .preview/site/ && echo 'Serve with: python3 -m http.server -d .preview/site 8000'"
+  },
+  "engines": { "node": ">=20" }
+}
