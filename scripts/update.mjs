@@ -156,6 +156,13 @@ async function build(config) {
   const ids = new Set([...(series?.matchList ?? []).map((m) => m.id), ...detailed.keys()]);
   const rawMatches = [...ids].map((id) => detailed.get(id) ?? series.matchList.find((m) => m.id === id));
   const dashboard = buildDashboard({ config, seriesName: series?.info?.name, rawMatches, sample: SAMPLE });
+  // Don't rewrite (and so don't commit) when only the timestamp would change.
+  const previous = await readJson(OUT);
+  const strip = (d) => JSON.stringify({ ...d, generatedAt: null });
+  if (previous && strip(previous) === strip(dashboard)) {
+    console.log('Dashboard unchanged; not rewriting');
+    return;
+  }
   await writeJson(OUT, dashboard);
   console.log(`Wrote ${path.relative(ROOT, OUT)} (${rawMatches.length} matches)`);
 }
