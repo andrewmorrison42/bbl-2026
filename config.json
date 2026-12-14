@@ -7,9 +7,10 @@
   "points": { "win": 2, "tie": 1, "noResult": 1, "loss": 0 },
   "finalsSpots": 4,
   "family": [
-    { "name": "Person 1", "team": "Perth Scorchers" },
-    { "name": "Person 2", "team": "Sydney Sixers" },
-    { "name": "Person 3", "team": "Brisbane Heat" },
-    { "name": "Person 4", "team": "Melbourne Stars" }
+    { "name": "GRETA", "team": "Melbourne Stars" },
+    { "name": "ANDY", "team": "Hobart Hurricanes" },
+    { "name": "ABIGAIL", "team": "Brisbane Heat" },
+    { "name": "THEO", "team": "Sydney Thunder" }
+    { "name": "CORA", "team": "Sydney Sixers" }
   ]
 }
