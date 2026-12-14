@@ -23,6 +23,21 @@ export function canonicalTeam(name) {
   return TEAMS.find((t) => n.includes(clean(t.name)))?.name ?? null;
 }
 
+/**
+ * Which team batted in an innings. CricAPI labels are messy: the second innings
+ * often reads "Melbourne Renegades,Perth Scorchers Inning 1" (both teams named).
+ * Rule: a label naming one unused team is that team; a label naming both goes to
+ * whichever team hasn't batted yet; anything after both have batted (super overs)
+ * returns null.
+ */
+export function inningTeam(label, teams, used) {
+  const named = teams.filter((t) => clean(label).includes(clean(t)));
+  const unused = teams.filter((t) => !used.has(t));
+  if (named.length === 1) return used.has(named[0]) ? null : named[0];
+  if (named.length > 1) return unused[0] ?? null;
+  return null;
+}
+
 /** "19.4" overs -> 118 balls. */
 export function oversToBalls(o) {
   if (o === undefined || o === null || o === '') return 0;
@@ -53,9 +68,11 @@ export function normaliseMatch(raw) {
 
   // First innings per team only (later ones are super overs).
   const innings = [];
+  const batted = new Set();
   for (const s of raw.score ?? []) {
-    const team = canonicalTeam(s.inning);
-    if (!team || innings.some((i) => i.team === team)) continue;
+    const team = inningTeam(s.inning, teams, batted);
+    if (!team) continue;
+    batted.add(team);
     const balls = oversToBalls(s.o);
     innings.push({ team, r: Number(s.r) || 0, w: Number(s.w) || 0, balls, allOut: Number(s.w) >= 10 });
   }
@@ -81,8 +98,8 @@ export function normaliseMatch(raw) {
     bowling = [];
     const seen = new Set();
     for (const inn of raw.scorecard) {
-      const batTeam = canonicalTeam(inn.inning);
-      if (!batTeam || seen.has(batTeam)) continue;
+      const batTeam = inningTeam(inn.inning, teams, seen);
+      if (!batTeam) continue;
       seen.add(batTeam);
       const bowlTeam = teams.find((t) => t !== batTeam) ?? null;
       for (const b of inn.batting ?? []) {

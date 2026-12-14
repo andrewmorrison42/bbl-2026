@@ -113,3 +113,31 @@ test('config.json is valid and every family team is a BBL club', async () => {
     assert.ok(canonicalTeam(f.team), `"${f.team}" (for ${f.name}) isn't one of the 8 BBL teams`);
   }
 });
+
+test('real CricAPI innings labels: second innings names both teams', () => {
+  // Shape taken from the live BBL 2026-27 1st Match response.
+  const m = normaliseMatch({
+    id: 'real-1',
+    name: 'Melbourne Renegades vs Perth Scorchers, 1st Match, Big Bash League 2026-27',
+    dateTimeGMT: '2026-12-14T08:15:00',
+    teams: ['Melbourne Renegades', 'Perth Scorchers'],
+    status: 'Perth Scorchers won by 4 wkts',
+    matchWinner: 'Perth Scorchers',
+    matchStarted: true,
+    matchEnded: true,
+    score: [
+      { r: 163, w: 6, o: 20, inning: 'melbourne renegades Inning 1' },
+      { r: 164, w: 6, o: 17.3, inning: 'Melbourne Renegades,Perth Scorchers Inning 1' },
+    ],
+    scorecard: [
+      { inning: 'melbourne renegades Inning 1', batting: [{ batsman: { id: 'a', name: 'Ren Bat' }, r: 50, b: 30, '4s': 2, '6s': 4 }], bowling: [{ bowler: { id: 'b', name: 'Sco Bowl' }, o: 4, r: 30, w: 3 }] },
+      { inning: 'Melbourne Renegades,Perth Scorchers Inning 1', batting: [{ batsman: { id: 'c', name: 'Sco Bat' }, r: 70, b: 40, '4s': 5, '6s': 6 }], bowling: [{ bowler: { id: 'd', name: 'Ren Bowl' }, o: 3.3, r: 40, w: 2 }] },
+    ],
+  });
+  assert.deepEqual(m.innings.map((i) => [i.team, i.r, i.balls]), [['Melbourne Renegades', 163, 120], ['Perth Scorchers', 164, 105]]);
+  assert.deepEqual(m.batting.map((b) => [b.team, b.name]), [['Melbourne Renegades', 'Ren Bat'], ['Perth Scorchers', 'Sco Bat']]);
+  assert.deepEqual(m.bowling.map((b) => [b.team, b.name]), [['Perth Scorchers', 'Sco Bowl'], ['Melbourne Renegades', 'Ren Bowl']]);
+  const ladder = computeLadder([m], points);
+  // Scorchers: 164/17.5 - 163/20 = +1.2214
+  assert.ok(Math.abs(ladder.find((r) => r.team === 'Perth Scorchers').nrr - (164 / 17.5 - 163 / 20)) < 1e-9);
+});

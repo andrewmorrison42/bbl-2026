@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:48:24.601Z",
+  "generatedAt": "2026-12-14T10:49:19.893Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -52,7 +52,7 @@
     {
       "name": "GRETA",
       "team": "Melbourne Stars",
-      "pos": 6,
+      "pos": 5,
       "pts": 0,
       "w": 0,
       "l": 0,
@@ -130,7 +130,7 @@
     {
       "name": "THEO",
       "team": "Sydney Thunder",
-      "pos": 8,
+      "pos": 7,
       "pts": 0,
       "w": 0,
       "l": 0,
@@ -156,7 +156,7 @@
     {
       "name": "CORA",
       "team": "Sydney Sixers",
-      "pos": 7,
+      "pos": 6,
       "pts": 0,
       "w": 0,
       "l": 0,
@@ -189,7 +189,7 @@
       "t": 0,
       "nr": 0,
       "pts": 2,
-      "nrr": 0,
+      "nrr": 1.2214285714285715,
       "form": [
         {
           "code": "W",
@@ -250,28 +250,6 @@
       ]
     },
     {
-      "team": "Melbourne Renegades",
-      "p": 1,
-      "w": 0,
-      "l": 1,
-      "t": 0,
-      "nr": 0,
-      "pts": 0,
-      "nrr": 0,
-      "form": [
-        {
-          "code": "L",
-          "opp": "Perth Scorchers",
-          "id": "37d90eef-5efa-4be7-9022-a3c6b1dc3de6"
-        }
-      ],
-      "race": [
-        0
-      ],
-      "pos": 5,
-      "owners": []
-    },
-    {
       "team": "Melbourne Stars",
       "p": 0,
       "w": 0,
@@ -282,7 +260,7 @@
       "nrr": 0,
       "form": [],
       "race": [],
-      "pos": 6,
+      "pos": 5,
       "owners": [
         "GRETA"
       ]
@@ -298,7 +276,7 @@
       "nrr": 0,
       "form": [],
       "race": [],
-      "pos": 7,
+      "pos": 6,
       "owners": [
         "CORA"
       ]
@@ -314,10 +292,32 @@
       "nrr": 0,
       "form": [],
       "race": [],
-      "pos": 8,
+      "pos": 7,
       "owners": [
         "THEO"
       ]
+    },
+    {
+      "team": "Melbourne Renegades",
+      "p": 1,
+      "w": 0,
+      "l": 1,
+      "t": 0,
+      "nr": 0,
+      "pts": 0,
+      "nrr": -1.2214285714285715,
+      "form": [
+        {
+          "code": "L",
+          "opp": "Perth Scorchers",
+          "id": "37d90eef-5efa-4be7-9022-a3c6b1dc3de6"
+        }
+      ],
+      "race": [
+        0
+      ],
+      "pos": 8,
+      "owners": []
     }
   ],
   "teamStats": {
@@ -352,7 +352,12 @@
         "r": 63,
         "games": 1
       },
-      "topWickets": null,
+      "topWickets": {
+        "name": "Thomas Stewart Rogers",
+        "w": 2,
+        "r": 26,
+        "games": 1
+      },
       "topSixes": {
         "name": "Michael Bracewell",
         "sixes": 5
@@ -373,16 +378,27 @@
       "biggestWin": null
     },
     "Perth Scorchers": {
-      "sixes": 0,
-      "topRuns": null,
+      "sixes": 7,
+      "topRuns": {
+        "name": "Ashton Turner",
+        "r": 63,
+        "games": 1
+      },
       "topWickets": {
         "name": "Lance Morris",
         "w": 2,
         "r": 24,
         "games": 1
       },
-      "topSixes": null,
-      "highest": null,
+      "topSixes": {
+        "name": "Ashton Turner",
+        "sixes": 4
+      },
+      "highest": {
+        "r": 164,
+        "w": 6,
+        "vs": "Melbourne Renegades"
+      },
       "biggestWin": {
         "runs": null,
         "wickets": {
@@ -410,10 +426,10 @@
   },
   "records": {
     "highestTotal": {
-      "r": 163,
+      "r": 164,
       "w": 6,
-      "team": "Melbourne Renegades",
-      "vs": "Perth Scorchers"
+      "team": "Perth Scorchers",
+      "vs": "Melbourne Renegades"
     },
     "lowestAllOut": null,
     "biggestWinRuns": null,
@@ -423,11 +439,11 @@
       "vs": "Melbourne Renegades"
     },
     "topScore": {
-      "name": "Michael Bracewell",
+      "name": "Ashton Turner",
       "r": 63,
-      "b": 39,
-      "team": "Melbourne Renegades",
-      "vs": "Perth Scorchers"
+      "b": 35,
+      "team": "Perth Scorchers",
+      "vs": "Melbourne Renegades"
     },
     "bestBowling": {
       "name": "Lance Morris",
@@ -437,7 +453,7 @@
       "vs": "Melbourne Renegades"
     },
     "mostSixesMatch": {
-      "value": 8,
+      "value": 15,
       "teams": [
         "Melbourne Renegades",
         "Perth Scorchers"
@@ -648,6 +664,12 @@
           "r": 163,
           "w": 6,
           "overs": "20.0"
+        },
+        {
+          "team": "Perth Scorchers",
+          "r": 164,
+          "w": 6,
+          "overs": "17.3"
         }
       ],
       "familyDerby": false
