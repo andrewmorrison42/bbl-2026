@@ -1,0 +1,1315 @@
+{
+  "info": {
+    "id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2",
+    "name": "Big Bash League 2026-27",
+    "startdate": "2026-12-12",
+    "enddate": "Jan 26",
+    "odi": 0,
+    "t20": 44,
+    "test": 0,
+    "squads": 0,
+    "matches": 44
+  },
+  "matchList": [
+    {
+      "id": "7b4c4f79-b96b-462c-809e-000ab0a90c52",
+      "name": "Sydney Thunder vs Melbourne Stars, 32nd Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 11, 08:15 GMT",
+      "venue": "Manuka Oval, Canberra",
+      "date": "2027-01-11",
+      "dateTimeGMT": "2027-01-11T08:15:00",
+      "teams": [
+        "Sydney Thunder",
+        "Melbourne Stars"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Stars",
+          "shortname": "MLS",
+          "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+        },
+        {
+          "name": "Sydney Thunder",
+          "shortname": "SYT",
+          "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "6f833d56-9962-4341-b441-0b8019ce18d1",
+      "name": "Melbourne Stars vs Sydney Sixers, 27th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 07, 08:15 GMT",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "date": "2027-01-07",
+      "dateTimeGMT": "2027-01-07T08:15:00",
+      "teams": [
+        "Melbourne Stars",
+        "Sydney Sixers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Stars",
+          "shortname": "MLS",
+          "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+        },
+        {
+          "name": "Sydney Sixers",
+          "shortname": "SYS",
+          "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c",
+      "name": "Melbourne Stars vs Adelaide Strikers, 5th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 18, 08:15 GMT",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "date": "2026-12-18",
+      "dateTimeGMT": "2026-12-18T08:15:00",
+      "teams": [
+        "Melbourne Stars",
+        "Adelaide Strikers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Adelaide Strikers",
+          "shortname": "ADS",
+          "img": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=48"
+        },
+        {
+          "name": "Melbourne Stars",
+          "shortname": "MLS",
+          "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "89bace87-b2d9-4685-b4d8-0c50e03743ea",
+      "name": "Adelaide Strikers vs Melbourne Renegades, 26th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 06, 08:15 GMT",
+      "venue": "Adelaide Oval, Adelaide",
+      "date": "2027-01-06",
+      "dateTimeGMT": "2027-01-06T08:15:00",
+      "teams": [
+        "Adelaide Strikers",
+        "Melbourne Renegades"
+      ],
+      "teamInfo": [
+        {
+          "name": "Adelaide Strikers",
+          "shortname": "ADS",
+          "img": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=48"
+        },
+        {
+          "name": "Melbourne Renegades",
+          "shortname": "MLR",
+          "img": "https://g.cricapi.com/iapi/221-637940203193119640.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "2d49471a-aa74-4ab0-b901-11c80f044013",
+      "name": "Brisbane Heat vs Adelaide Strikers, 15th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 28, 08:15 GMT",
+      "venue": "The Gabba, Brisbane",
+      "date": "2026-12-28",
+      "dateTimeGMT": "2026-12-28T08:15:00",
+      "teams": [
+        "Brisbane Heat",
+        "Adelaide Strikers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Adelaide Strikers",
+          "shortname": "ADS",
+          "img": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=48"
+        },
+        {
+          "name": "Brisbane Heat",
+          "shortname": "BRH",
+          "img": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "880a7f9c-6325-41c3-ad82-24244526a560",
+      "name": "Adelaide Strikers vs Melbourne Stars, 18th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 31, 08:15 GMT",
+      "venue": "Adelaide Oval, Adelaide",
+      "date": "2026-12-31",
+      "dateTimeGMT": "2026-12-31T08:15:00",
+      "teams": [
+        "Adelaide Strikers",
+        "Melbourne Stars"
+      ],
+      "teamInfo": [
+        {
+          "name": "Adelaide Strikers",
+          "shortname": "ADS",
+          "img": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=48"
+        },
+        {
+          "name": "Melbourne Stars",
+          "shortname": "MLS",
+          "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "7938840e-ef01-4724-acbb-271c992160e9",
+      "name": "Perth Scorchers vs Melbourne Stars, 13th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 26, 10:15 GMT",
+      "venue": "Perth Stadium, Perth",
+      "date": "2026-12-26",
+      "dateTimeGMT": "2026-12-26T10:15:00",
+      "teams": [
+        "Perth Scorchers",
+        "Melbourne Stars"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Stars",
+          "shortname": "MLS",
+          "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+        },
+        {
+          "name": "Perth Scorchers",
+          "shortname": "PRS",
+          "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "8f5f6bca-d4ec-4a3b-bf85-2ce02643cf04",
+      "name": "Brisbane Heat vs Sydney Thunder, 40th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 17, 09:15 GMT",
+      "venue": "The Gabba, Brisbane",
+      "date": "2027-01-17",
+      "dateTimeGMT": "2027-01-17T09:15:00",
+      "teams": [
+        "Brisbane Heat",
+        "Sydney Thunder"
+      ],
+      "teamInfo": [
+        {
+          "name": "Brisbane Heat",
+          "shortname": "BRH",
+          "img": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48"
+        },
+        {
+          "name": "Sydney Thunder",
+          "shortname": "SYT",
+          "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "8473b12b-a0b4-4417-a088-3bcbb39e50a1",
+      "name": "Tbc vs Tbc, Qualifier, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 19, 08:30 GMT",
+      "venue": "TBC, TBC",
+      "date": "2027-01-19",
+      "dateTimeGMT": "2027-01-19T08:30:00",
+      "teams": [
+        "Tbc",
+        "Tbc"
+      ],
+      "teamInfo": [
+        {
+          "name": "Tbc",
+          "shortname": "TBC",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "44b6049c-0dbf-43d7-b34c-3da76108855d",
+      "name": "Adelaide Strikers vs Hobart Hurricanes, 33rd Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 12, 08:15 GMT",
+      "venue": "Adelaide Oval, Adelaide",
+      "date": "2027-01-12",
+      "dateTimeGMT": "2027-01-12T08:15:00",
+      "teams": [
+        "Adelaide Strikers",
+        "Hobart Hurricanes"
+      ],
+      "teamInfo": [
+        {
+          "name": "Adelaide Strikers",
+          "shortname": "ADS",
+          "img": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=48"
+        },
+        {
+          "name": "Hobart Hurricanes",
+          "shortname": "HBH",
+          "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "17657884-8b49-4ea8-8f2e-5753451451ff",
+      "name": "Sydney Thunder vs Perth Scorchers, 21st Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 02, 08:15 GMT",
+      "venue": "Sydney Showground Stadium, Sydney",
+      "date": "2027-01-02",
+      "dateTimeGMT": "2027-01-02T08:15:00",
+      "teams": [
+        "Sydney Thunder",
+        "Perth Scorchers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Perth Scorchers",
+          "shortname": "PRS",
+          "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
+        },
+        {
+          "name": "Sydney Thunder",
+          "shortname": "SYT",
+          "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "57a0fcf0-5216-4d0f-a305-5d081b36700b",
+      "name": "Melbourne Stars vs Hobart Hurricanes, 35th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 14, 08:15 GMT",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "date": "2027-01-14",
+      "dateTimeGMT": "2027-01-14T08:15:00",
+      "teams": [
+        "Melbourne Stars",
+        "Hobart Hurricanes"
+      ],
+      "teamInfo": [
+        {
+          "name": "Hobart Hurricanes",
+          "shortname": "HBH",
+          "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+        },
+        {
+          "name": "Melbourne Stars",
+          "shortname": "MLS",
+          "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "e01f767b-f3d2-4b49-94f8-68e5eb2124e1",
+      "name": "Brisbane Heat vs Sydney Sixers, 2nd Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 15, 08:15 GMT",
+      "venue": "The Gabba, Brisbane",
+      "date": "2026-12-15",
+      "dateTimeGMT": "2026-12-15T08:15:00",
+      "teams": [
+        "Brisbane Heat",
+        "Sydney Sixers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Brisbane Heat",
+          "shortname": "BRH",
+          "img": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48"
+        },
+        {
+          "name": "Sydney Sixers",
+          "shortname": "SYS",
+          "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "3372d83a-023e-4723-8b46-6978778cbe5d",
+      "name": "Brisbane Heat vs Hobart Hurricanes, 20th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 01, 08:15 GMT",
+      "venue": "The Gabba, Brisbane",
+      "date": "2027-01-01",
+      "dateTimeGMT": "2027-01-01T08:15:00",
+      "teams": [
+        "Brisbane Heat",
+        "Hobart Hurricanes"
+      ],
+      "teamInfo": [
+        {
+          "name": "Brisbane Heat",
+          "shortname": "BRH",
+          "img": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48"
+        },
+        {
+          "name": "Hobart Hurricanes",
+          "shortname": "HBH",
+          "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "ee538329-2f05-410b-8a82-6ae71f235f0a",
+      "name": "Hobart Hurricanes vs Sydney Thunder, 25th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 05, 08:15 GMT",
+      "venue": "Bellerive Oval, Hobart",
+      "date": "2027-01-05",
+      "dateTimeGMT": "2027-01-05T08:15:00",
+      "teams": [
+        "Hobart Hurricanes",
+        "Sydney Thunder"
+      ],
+      "teamInfo": [
+        {
+          "name": "Hobart Hurricanes",
+          "shortname": "HBH",
+          "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+        },
+        {
+          "name": "Sydney Thunder",
+          "shortname": "SYT",
+          "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "011dfa9f-c03e-430d-8757-6b9ea077ecac",
+      "name": "Sydney Sixers vs Adelaide Strikers, 22nd Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 03, 08:15 GMT",
+      "venue": "Manuka Oval, Canberra",
+      "date": "2027-01-03",
+      "dateTimeGMT": "2027-01-03T08:15:00",
+      "teams": [
+        "Sydney Sixers",
+        "Adelaide Strikers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Adelaide Strikers",
+          "shortname": "ADS",
+          "img": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=48"
+        },
+        {
+          "name": "Sydney Sixers",
+          "shortname": "SYS",
+          "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "0a52221d-f489-45d9-8beb-6d02f63effb1",
+      "name": "Sydney Sixers vs Sydney Thunder, 36th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 15, 08:15 GMT",
+      "venue": "Sydney Cricket Ground, Sydney",
+      "date": "2027-01-15",
+      "dateTimeGMT": "2027-01-15T08:15:00",
+      "teams": [
+        "Sydney Sixers",
+        "Sydney Thunder"
+      ],
+      "teamInfo": [
+        {
+          "name": "Sydney Sixers",
+          "shortname": "SYS",
+          "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
+        },
+        {
+          "name": "Sydney Thunder",
+          "shortname": "SYT",
+          "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "900e2e65-ac60-4d50-bbbb-719af33f1e9b",
+      "name": "Melbourne Stars vs Brisbane Heat, 8th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 21, 08:15 GMT",
+      "venue": "Junction Oval, Melbourne",
+      "date": "2026-12-21",
+      "dateTimeGMT": "2026-12-21T08:15:00",
+      "teams": [
+        "Melbourne Stars",
+        "Brisbane Heat"
+      ],
+      "teamInfo": [
+        {
+          "name": "Brisbane Heat",
+          "shortname": "BRH",
+          "img": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48"
+        },
+        {
+          "name": "Melbourne Stars",
+          "shortname": "MLS",
+          "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "7e68c1b5-dfe8-438e-9432-7e0dfb14df71",
+      "name": "Adelaide Strikers vs Perth Scorchers, 37th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 16, 05:00 GMT",
+      "venue": "Adelaide Oval, Adelaide",
+      "date": "2027-01-16",
+      "dateTimeGMT": "2027-01-16T05:00:00",
+      "teams": [
+        "Adelaide Strikers",
+        "Perth Scorchers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Adelaide Strikers",
+          "shortname": "ADS",
+          "img": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=48"
+        },
+        {
+          "name": "Perth Scorchers",
+          "shortname": "PRS",
+          "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
+      "name": "Hobart Hurricanes vs Melbourne Stars, 16th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 29, 08:15 GMT",
+      "venue": "Bellerive Oval, Hobart",
+      "date": "2026-12-29",
+      "dateTimeGMT": "2026-12-29T08:15:00",
+      "teams": [
+        "Hobart Hurricanes",
+        "Melbourne Stars"
+      ],
+      "teamInfo": [
+        {
+          "name": "Hobart Hurricanes",
+          "shortname": "HBH",
+          "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+        },
+        {
+          "name": "Melbourne Stars",
+          "shortname": "MLS",
+          "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "6c01aeb6-8b9b-49d9-84a2-7fbde9df2521",
+      "name": "Tbc vs Tbc, Knockout, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 20, 08:30 GMT",
+      "venue": "TBC, TBC",
+      "date": "2027-01-20",
+      "dateTimeGMT": "2027-01-20T08:30:00",
+      "teams": [
+        "Tbc",
+        "Tbc"
+      ],
+      "teamInfo": [
+        {
+          "name": "Tbc",
+          "shortname": "TBC",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "e6d01541-d989-4774-8bcd-7fd46eded483",
+      "name": "Sydney Thunder vs Sydney Sixers, 6th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 19, 08:15 GMT",
+      "venue": "Sydney Showground Stadium, Sydney",
+      "date": "2026-12-19",
+      "dateTimeGMT": "2026-12-19T08:15:00",
+      "teams": [
+        "Sydney Thunder",
+        "Sydney Sixers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Sydney Sixers",
+          "shortname": "SYS",
+          "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
+        },
+        {
+          "name": "Sydney Thunder",
+          "shortname": "SYT",
+          "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "d3eb24eb-5f04-466f-b130-835f0806f3f9",
+      "name": "Perth Scorchers vs Melbourne Renegades, 34th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 13, 08:15 GMT",
+      "venue": "Perth Stadium, Perth",
+      "date": "2027-01-13",
+      "dateTimeGMT": "2027-01-13T08:15:00",
+      "teams": [
+        "Perth Scorchers",
+        "Melbourne Renegades"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Renegades",
+          "shortname": "MLR",
+          "img": "https://g.cricapi.com/iapi/221-637940203193119640.webp?w=48"
+        },
+        {
+          "name": "Perth Scorchers",
+          "shortname": "PRS",
+          "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "51b22a3e-f7c4-4002-8d8e-8b22dddb2a73",
+      "name": "Sydney Sixers vs Perth Scorchers, 30th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 10, 02:45 GMT",
+      "venue": "Sydney Cricket Ground, Sydney",
+      "date": "2027-01-10",
+      "dateTimeGMT": "2027-01-10T02:45:00",
+      "teams": [
+        "Sydney Sixers",
+        "Perth Scorchers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Perth Scorchers",
+          "shortname": "PRS",
+          "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
+        },
+        {
+          "name": "Sydney Sixers",
+          "shortname": "SYS",
+          "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "7dc2306a-dff2-4659-8370-8e4a3e65baa7",
+      "name": "Tbc vs Tbc, Final, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 26, 08:30 GMT",
+      "venue": "TBC, TBC",
+      "date": "2027-01-26",
+      "dateTimeGMT": "2027-01-26T08:30:00",
+      "teams": [
+        "Tbc",
+        "Tbc"
+      ],
+      "teamInfo": [
+        {
+          "name": "Tbc",
+          "shortname": "TBC",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "7de61205-d558-4e1d-9535-94d2ba824585",
+      "name": "Perth Scorchers vs Brisbane Heat, 24th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 04, 10:15 GMT",
+      "venue": "Perth Stadium, Perth",
+      "date": "2027-01-04",
+      "dateTimeGMT": "2027-01-04T10:15:00",
+      "teams": [
+        "Perth Scorchers",
+        "Brisbane Heat"
+      ],
+      "teamInfo": [
+        {
+          "name": "Brisbane Heat",
+          "shortname": "BRH",
+          "img": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48"
+        },
+        {
+          "name": "Perth Scorchers",
+          "shortname": "PRS",
+          "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "e98dc474-0a03-42c3-b3ad-98d4130a545c",
+      "name": "Hobart Hurricanes vs Brisbane Heat, 4th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 17, 08:15 GMT",
+      "venue": "Bellerive Oval, Hobart",
+      "date": "2026-12-17",
+      "dateTimeGMT": "2026-12-17T08:15:00",
+      "teams": [
+        "Hobart Hurricanes",
+        "Brisbane Heat"
+      ],
+      "teamInfo": [
+        {
+          "name": "Brisbane Heat",
+          "shortname": "BRH",
+          "img": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48"
+        },
+        {
+          "name": "Hobart Hurricanes",
+          "shortname": "HBH",
+          "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "2f261ff6-2aba-4591-b572-a1def987980d",
+      "name": "Melbourne Stars vs Melbourne Renegades, 23rd Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 04, 07:05 GMT",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "date": "2027-01-04",
+      "dateTimeGMT": "2027-01-04T07:05:00",
+      "teams": [
+        "Melbourne Stars",
+        "Melbourne Renegades"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Renegades",
+          "shortname": "MLR",
+          "img": "https://g.cricapi.com/iapi/221-637940203193119640.webp?w=48"
+        },
+        {
+          "name": "Melbourne Stars",
+          "shortname": "MLS",
+          "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c",
+      "name": "Melbourne Renegades vs Sydney Sixers, 19th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 01, 05:00 GMT",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "date": "2027-01-01",
+      "dateTimeGMT": "2027-01-01T05:00:00",
+      "teams": [
+        "Melbourne Renegades",
+        "Sydney Sixers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Renegades",
+          "shortname": "MLR",
+          "img": "https://g.cricapi.com/iapi/221-637940203193119640.webp?w=48"
+        },
+        {
+          "name": "Sydney Sixers",
+          "shortname": "SYS",
+          "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "367da571-b359-46b1-a429-a22d10786eb4",
+      "name": "Sydney Sixers vs Brisbane Heat, 12th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 26, 07:00 GMT",
+      "venue": "Sydney Cricket Ground, Sydney",
+      "date": "2026-12-26",
+      "dateTimeGMT": "2026-12-26T07:00:00",
+      "teams": [
+        "Sydney Sixers",
+        "Brisbane Heat"
+      ],
+      "teamInfo": [
+        {
+          "name": "Brisbane Heat",
+          "shortname": "BRH",
+          "img": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48"
+        },
+        {
+          "name": "Sydney Sixers",
+          "shortname": "SYS",
+          "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "37d90eef-5efa-4be7-9022-a3c6b1dc3de6",
+      "name": "Melbourne Renegades vs Perth Scorchers, 1st Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Perth Scorchers won by 4 wkts",
+      "venue": "MA Chidambaram Stadium, Chennai",
+      "date": "2026-12-12",
+      "dateTimeGMT": "2026-12-12T08:00:00",
+      "teams": [
+        "Melbourne Renegades",
+        "Perth Scorchers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Renegades",
+          "shortname": "MLR",
+          "img": "https://g.cricapi.com/iapi/221-637940203193119640.webp?w=48"
+        },
+        {
+          "name": "Perth Scorchers",
+          "shortname": "PRS",
+          "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f",
+      "name": "Perth Scorchers vs Hobart Hurricanes, 7th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 20, 08:15 GMT",
+      "venue": "Perth Stadium, Perth",
+      "date": "2026-12-20",
+      "dateTimeGMT": "2026-12-20T08:15:00",
+      "teams": [
+        "Perth Scorchers",
+        "Hobart Hurricanes"
+      ],
+      "teamInfo": [
+        {
+          "name": "Hobart Hurricanes",
+          "shortname": "HBH",
+          "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+        },
+        {
+          "name": "Perth Scorchers",
+          "shortname": "PRS",
+          "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "cbfba32e-af07-4f06-b530-b2211adad584",
+      "name": "Melbourne Renegades vs Melbourne Stars, 38th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 16, 08:15 GMT",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "date": "2027-01-16",
+      "dateTimeGMT": "2027-01-16T08:15:00",
+      "teams": [
+        "Melbourne Renegades",
+        "Melbourne Stars"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Renegades",
+          "shortname": "MLR",
+          "img": "https://g.cricapi.com/iapi/221-637940203193119640.webp?w=48"
+        },
+        {
+          "name": "Melbourne Stars",
+          "shortname": "MLS",
+          "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "16cc61a6-4602-4b43-ada9-c582d94de06b",
+      "name": "Tbc vs Tbc, Challenger, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 23, 08:30 GMT",
+      "venue": "TBC, TBC",
+      "date": "2027-01-23",
+      "dateTimeGMT": "2027-01-23T08:30:00",
+      "teams": [
+        "Tbc",
+        "Tbc"
+      ],
+      "teamInfo": [
+        {
+          "name": "Tbc",
+          "shortname": "TBC",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "0f9ef7b9-519e-4aab-93b4-cd1213ebc427",
+      "name": "Hobart Hurricanes vs Adelaide Strikers, 29th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 09, 08:15 GMT",
+      "venue": "Aurora Stadium, Launceston",
+      "date": "2027-01-09",
+      "dateTimeGMT": "2027-01-09T08:15:00",
+      "teams": [
+        "Hobart Hurricanes",
+        "Adelaide Strikers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Adelaide Strikers",
+          "shortname": "ADS",
+          "img": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=48"
+        },
+        {
+          "name": "Hobart Hurricanes",
+          "shortname": "HBH",
+          "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "ffbf8014-2720-494d-9f81-cde717ce33ea",
+      "name": "Brisbane Heat vs Perth Scorchers, 28th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 08, 08:15 GMT",
+      "venue": "The Gabba, Brisbane",
+      "date": "2027-01-08",
+      "dateTimeGMT": "2027-01-08T08:15:00",
+      "teams": [
+        "Brisbane Heat",
+        "Perth Scorchers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Brisbane Heat",
+          "shortname": "BRH",
+          "img": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48"
+        },
+        {
+          "name": "Perth Scorchers",
+          "shortname": "PRS",
+          "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08",
+      "name": "Adelaide Strikers vs Sydney Thunder, 10th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 23, 08:15 GMT",
+      "venue": "Adelaide Oval, Adelaide",
+      "date": "2026-12-23",
+      "dateTimeGMT": "2026-12-23T08:15:00",
+      "teams": [
+        "Adelaide Strikers",
+        "Sydney Thunder"
+      ],
+      "teamInfo": [
+        {
+          "name": "Adelaide Strikers",
+          "shortname": "ADS",
+          "img": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=48"
+        },
+        {
+          "name": "Sydney Thunder",
+          "shortname": "SYT",
+          "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "d3fc3326-569b-4885-889c-d8441dce3e2d",
+      "name": "Melbourne Renegades vs Brisbane Heat, 31st Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 10, 08:15 GMT",
+      "venue": "Junction Oval, Melbourne",
+      "date": "2027-01-10",
+      "dateTimeGMT": "2027-01-10T08:15:00",
+      "teams": [
+        "Melbourne Renegades",
+        "Brisbane Heat"
+      ],
+      "teamInfo": [
+        {
+          "name": "Brisbane Heat",
+          "shortname": "BRH",
+          "img": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48"
+        },
+        {
+          "name": "Melbourne Renegades",
+          "shortname": "MLR",
+          "img": "https://g.cricapi.com/iapi/221-637940203193119640.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "66ef04ef-3de0-45ac-b952-ea3adf2a1296",
+      "name": "Sydney Sixers vs Melbourne Renegades, 9th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 22, 08:15 GMT",
+      "venue": "Sydney Cricket Ground, Sydney",
+      "date": "2026-12-22",
+      "dateTimeGMT": "2026-12-22T08:15:00",
+      "teams": [
+        "Sydney Sixers",
+        "Melbourne Renegades"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Renegades",
+          "shortname": "MLR",
+          "img": "https://g.cricapi.com/iapi/221-637940203193119640.webp?w=48"
+        },
+        {
+          "name": "Sydney Sixers",
+          "shortname": "SYS",
+          "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "cb4a99ca-9ae6-49e0-a9b3-eb83f0fe633a",
+      "name": "Hobart Hurricanes vs Sydney Sixers, 39th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 17, 02:40 GMT",
+      "venue": "Bellerive Oval, Hobart",
+      "date": "2027-01-17",
+      "dateTimeGMT": "2027-01-17T02:40:00",
+      "teams": [
+        "Hobart Hurricanes",
+        "Sydney Sixers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Hobart Hurricanes",
+          "shortname": "HBH",
+          "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+        },
+        {
+          "name": "Sydney Sixers",
+          "shortname": "SYS",
+          "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+      "name": "Perth Scorchers vs Sydney Thunder, 17th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 30, 08:15 GMT",
+      "venue": "Perth Stadium, Perth",
+      "date": "2026-12-30",
+      "dateTimeGMT": "2026-12-30T08:15:00",
+      "teams": [
+        "Perth Scorchers",
+        "Sydney Thunder"
+      ],
+      "teamInfo": [
+        {
+          "name": "Perth Scorchers",
+          "shortname": "PRS",
+          "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
+        },
+        {
+          "name": "Sydney Thunder",
+          "shortname": "SYT",
+          "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "80718e75-246e-4bc0-a974-f7f27564031d",
+      "name": "Sydney Thunder vs Melbourne Renegades, 14th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 27, 08:15 GMT",
+      "venue": "Sydney Showground Stadium, Sydney",
+      "date": "2026-12-27",
+      "dateTimeGMT": "2026-12-27T08:15:00",
+      "teams": [
+        "Sydney Thunder",
+        "Melbourne Renegades"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Renegades",
+          "shortname": "MLR",
+          "img": "https://g.cricapi.com/iapi/221-637940203193119640.webp?w=48"
+        },
+        {
+          "name": "Sydney Thunder",
+          "shortname": "SYT",
+          "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515",
+      "name": "Sydney Thunder vs Adelaide Strikers, 3rd Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 16, 08:15 GMT",
+      "venue": "Manuka Oval, Canberra",
+      "date": "2026-12-16",
+      "dateTimeGMT": "2026-12-16T08:15:00",
+      "teams": [
+        "Sydney Thunder",
+        "Adelaide Strikers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Adelaide Strikers",
+          "shortname": "ADS",
+          "img": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=48"
+        },
+        {
+          "name": "Sydney Thunder",
+          "shortname": "SYT",
+          "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "037e2987-ba66-4727-a989-fe39744ba201",
+      "name": "Melbourne Renegades vs Hobart Hurricanes, 11th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Dec 24, 08:15 GMT",
+      "venue": "Junction Oval, Melbourne",
+      "date": "2026-12-24",
+      "dateTimeGMT": "2026-12-24T08:15:00",
+      "teams": [
+        "Melbourne Renegades",
+        "Hobart Hurricanes"
+      ],
+      "teamInfo": [
+        {
+          "name": "Hobart Hurricanes",
+          "shortname": "HBH",
+          "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+        },
+        {
+          "name": "Melbourne Renegades",
+          "shortname": "MLR",
+          "img": "https://g.cricapi.com/iapi/221-637940203193119640.webp?w=48"
+        }
+      ],
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-22T09:29:06.788Z",
+  "generatedAt": "2026-12-14T10:48:24.601Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
-  "seriesName": null,
+  "seriesName": "Big Bash League 2026-27",
   "finalsSpots": 4,
   "gamesPerTeam": 10,
   "teams": [
@@ -50,8 +50,8 @@
   ],
   "family": [
     {
-      "name": "Person 1",
-      "team": "Perth Scorchers",
+      "name": "GRETA",
+      "team": "Melbourne Stars",
       "pos": 6,
       "pts": 0,
       "w": 0,
@@ -60,10 +60,101 @@
       "p": 0,
       "nrr": 0,
       "form": [],
-      "next": null
+      "next": {
+        "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c",
+        "name": "Melbourne Stars vs Adelaide Strikers, 5th Match, Big Bash League 2026-27",
+        "time": 1797581700000,
+        "venue": "Melbourne Cricket Ground, Melbourne",
+        "teams": [
+          "Melbourne Stars",
+          "Adelaide Strikers"
+        ],
+        "isFinal": false,
+        "status": "Match starts at Dec 18, 08:15 GMT",
+        "result": null,
+        "innings": []
+      }
     },
     {
-      "name": "Person 2",
+      "name": "ANDY",
+      "team": "Hobart Hurricanes",
+      "pos": 4,
+      "pts": 0,
+      "w": 0,
+      "l": 0,
+      "nr": 0,
+      "p": 0,
+      "nrr": 0,
+      "form": [],
+      "next": {
+        "id": "e98dc474-0a03-42c3-b3ad-98d4130a545c",
+        "name": "Hobart Hurricanes vs Brisbane Heat, 4th Match, Big Bash League 2026-27",
+        "time": 1797495300000,
+        "venue": "Bellerive Oval, Hobart",
+        "teams": [
+          "Hobart Hurricanes",
+          "Brisbane Heat"
+        ],
+        "isFinal": false,
+        "status": "Match starts at Dec 17, 08:15 GMT",
+        "result": null,
+        "innings": []
+      }
+    },
+    {
+      "name": "ABIGAIL",
+      "team": "Brisbane Heat",
+      "pos": 3,
+      "pts": 0,
+      "w": 0,
+      "l": 0,
+      "nr": 0,
+      "p": 0,
+      "nrr": 0,
+      "form": [],
+      "next": {
+        "id": "e01f767b-f3d2-4b49-94f8-68e5eb2124e1",
+        "name": "Brisbane Heat vs Sydney Sixers, 2nd Match, Big Bash League 2026-27",
+        "time": 1797322500000,
+        "venue": "The Gabba, Brisbane",
+        "teams": [
+          "Brisbane Heat",
+          "Sydney Sixers"
+        ],
+        "isFinal": false,
+        "status": "Match starts at Dec 15, 08:15 GMT",
+        "result": null,
+        "innings": []
+      }
+    },
+    {
+      "name": "THEO",
+      "team": "Sydney Thunder",
+      "pos": 8,
+      "pts": 0,
+      "w": 0,
+      "l": 0,
+      "nr": 0,
+      "p": 0,
+      "nrr": 0,
+      "form": [],
+      "next": {
+        "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515",
+        "name": "Sydney Thunder vs Adelaide Strikers, 3rd Match, Big Bash League 2026-27",
+        "time": 1797408900000,
+        "venue": "Manuka Oval, Canberra",
+        "teams": [
+          "Sydney Thunder",
+          "Adelaide Strikers"
+        ],
+        "isFinal": false,
+        "status": "Match starts at Dec 16, 08:15 GMT",
+        "result": null,
+        "innings": []
+      }
+    },
+    {
+      "name": "CORA",
       "team": "Sydney Sixers",
       "pos": 7,
       "pts": 0,
@@ -73,36 +164,45 @@
       "p": 0,
       "nrr": 0,
       "form": [],
-      "next": null
-    },
-    {
-      "name": "Person 3",
-      "team": "Brisbane Heat",
-      "pos": 2,
-      "pts": 0,
-      "w": 0,
-      "l": 0,
-      "nr": 0,
-      "p": 0,
-      "nrr": 0,
-      "form": [],
-      "next": null
-    },
-    {
-      "name": "Person 4",
-      "team": "Melbourne Stars",
-      "pos": 5,
-      "pts": 0,
-      "w": 0,
-      "l": 0,
-      "nr": 0,
-      "p": 0,
-      "nrr": 0,
-      "form": [],
-      "next": null
+      "next": {
+        "id": "e01f767b-f3d2-4b49-94f8-68e5eb2124e1",
+        "name": "Brisbane Heat vs Sydney Sixers, 2nd Match, Big Bash League 2026-27",
+        "time": 1797322500000,
+        "venue": "The Gabba, Brisbane",
+        "teams": [
+          "Brisbane Heat",
+          "Sydney Sixers"
+        ],
+        "isFinal": false,
+        "status": "Match starts at Dec 15, 08:15 GMT",
+        "result": null,
+        "innings": []
+      }
     }
   ],
   "ladder": [
+    {
+      "team": "Perth Scorchers",
+      "p": 1,
+      "w": 1,
+      "l": 0,
+      "t": 0,
+      "nr": 0,
+      "pts": 2,
+      "nrr": 0,
+      "form": [
+        {
+          "code": "W",
+          "opp": "Melbourne Renegades",
+          "id": "37d90eef-5efa-4be7-9022-a3c6b1dc3de6"
+        }
+      ],
+      "race": [
+        2
+      ],
+      "pos": 1,
+      "owners": []
+    },
     {
       "team": "Adelaide Strikers",
       "p": 0,
@@ -114,7 +214,7 @@
       "nrr": 0,
       "form": [],
       "race": [],
-      "pos": 1,
+      "pos": 2,
       "owners": []
     },
     {
@@ -128,9 +228,9 @@
       "nrr": 0,
       "form": [],
       "race": [],
-      "pos": 2,
+      "pos": 3,
       "owners": [
-        "Person 3"
+        "ABIGAIL"
       ]
     },
     {
@@ -144,21 +244,31 @@
       "nrr": 0,
       "form": [],
       "race": [],
-      "pos": 3,
-      "owners": []
+      "pos": 4,
+      "owners": [
+        "ANDY"
+      ]
     },
     {
       "team": "Melbourne Renegades",
-      "p": 0,
+      "p": 1,
       "w": 0,
-      "l": 0,
+      "l": 1,
       "t": 0,
       "nr": 0,
       "pts": 0,
       "nrr": 0,
-      "form": [],
-      "race": [],
-      "pos": 4,
+      "form": [
+        {
+          "code": "L",
+          "opp": "Perth Scorchers",
+          "id": "37d90eef-5efa-4be7-9022-a3c6b1dc3de6"
+        }
+      ],
+      "race": [
+        0
+      ],
+      "pos": 5,
       "owners": []
     },
     {
@@ -172,25 +282,9 @@
       "nrr": 0,
       "form": [],
       "race": [],
-      "pos": 5,
-      "owners": [
-        "Person 4"
-      ]
-    },
-    {
-      "team": "Perth Scorchers",
-      "p": 0,
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "nr": 0,
-      "pts": 0,
-      "nrr": 0,
-      "form": [],
-      "race": [],
       "pos": 6,
       "owners": [
-        "Person 1"
+        "GRETA"
       ]
     },
     {
@@ -206,7 +300,7 @@
       "race": [],
       "pos": 7,
       "owners": [
-        "Person 2"
+        "CORA"
       ]
     },
     {
@@ -221,7 +315,9 @@
       "form": [],
       "race": [],
       "pos": 8,
-      "owners": []
+      "owners": [
+        "THEO"
+      ]
     }
   ],
   "teamStats": {
@@ -250,11 +346,22 @@
       "biggestWin": null
     },
     "Melbourne Renegades": {
-      "sixes": null,
-      "topRuns": null,
+      "sixes": 8,
+      "topRuns": {
+        "name": "Michael Bracewell",
+        "r": 63,
+        "games": 1
+      },
       "topWickets": null,
-      "topSixes": null,
-      "highest": null,
+      "topSixes": {
+        "name": "Michael Bracewell",
+        "sixes": 5
+      },
+      "highest": {
+        "r": 163,
+        "w": 6,
+        "vs": "Perth Scorchers"
+      },
       "biggestWin": null
     },
     "Melbourne Stars": {
@@ -266,12 +373,23 @@
       "biggestWin": null
     },
     "Perth Scorchers": {
-      "sixes": null,
+      "sixes": 0,
       "topRuns": null,
-      "topWickets": null,
+      "topWickets": {
+        "name": "Lance Morris",
+        "w": 2,
+        "r": 24,
+        "games": 1
+      },
       "topSixes": null,
       "highest": null,
-      "biggestWin": null
+      "biggestWin": {
+        "runs": null,
+        "wickets": {
+          "value": 4,
+          "vs": "Melbourne Renegades"
+        }
+      }
     },
     "Sydney Sixers": {
       "sixes": null,
@@ -291,14 +409,248 @@
     }
   },
   "records": {
-    "highestTotal": null,
+    "highestTotal": {
+      "r": 163,
+      "w": 6,
+      "team": "Melbourne Renegades",
+      "vs": "Perth Scorchers"
+    },
     "lowestAllOut": null,
     "biggestWinRuns": null,
-    "biggestWinWickets": null,
-    "topScore": null,
-    "bestBowling": null,
-    "mostSixesMatch": null
+    "biggestWinWickets": {
+      "value": 4,
+      "team": "Perth Scorchers",
+      "vs": "Melbourne Renegades"
+    },
+    "topScore": {
+      "name": "Michael Bracewell",
+      "r": 63,
+      "b": 39,
+      "team": "Melbourne Renegades",
+      "vs": "Perth Scorchers"
+    },
+    "bestBowling": {
+      "name": "Lance Morris",
+      "w": 2,
+      "r": 24,
+      "team": "Perth Scorchers",
+      "vs": "Melbourne Renegades"
+    },
+    "mostSixesMatch": {
+      "value": 8,
+      "teams": [
+        "Melbourne Renegades",
+        "Perth Scorchers"
+      ]
+    }
   },
-  "upcoming": [],
-  "results": []
+  "upcoming": [
+    {
+      "id": "e01f767b-f3d2-4b49-94f8-68e5eb2124e1",
+      "name": "Brisbane Heat vs Sydney Sixers, 2nd Match, Big Bash League 2026-27",
+      "time": 1797322500000,
+      "venue": "The Gabba, Brisbane",
+      "teams": [
+        "Brisbane Heat",
+        "Sydney Sixers"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 15, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": true
+    },
+    {
+      "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515",
+      "name": "Sydney Thunder vs Adelaide Strikers, 3rd Match, Big Bash League 2026-27",
+      "time": 1797408900000,
+      "venue": "Manuka Oval, Canberra",
+      "teams": [
+        "Sydney Thunder",
+        "Adelaide Strikers"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 16, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
+    },
+    {
+      "id": "e98dc474-0a03-42c3-b3ad-98d4130a545c",
+      "name": "Hobart Hurricanes vs Brisbane Heat, 4th Match, Big Bash League 2026-27",
+      "time": 1797495300000,
+      "venue": "Bellerive Oval, Hobart",
+      "teams": [
+        "Hobart Hurricanes",
+        "Brisbane Heat"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 17, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": true
+    },
+    {
+      "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c",
+      "name": "Melbourne Stars vs Adelaide Strikers, 5th Match, Big Bash League 2026-27",
+      "time": 1797581700000,
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "teams": [
+        "Melbourne Stars",
+        "Adelaide Strikers"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 18, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
+    },
+    {
+      "id": "e6d01541-d989-4774-8bcd-7fd46eded483",
+      "name": "Sydney Thunder vs Sydney Sixers, 6th Match, Big Bash League 2026-27",
+      "time": 1797668100000,
+      "venue": "Sydney Showground Stadium, Sydney",
+      "teams": [
+        "Sydney Thunder",
+        "Sydney Sixers"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 19, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": true
+    },
+    {
+      "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f",
+      "name": "Perth Scorchers vs Hobart Hurricanes, 7th Match, Big Bash League 2026-27",
+      "time": 1797754500000,
+      "venue": "Perth Stadium, Perth",
+      "teams": [
+        "Perth Scorchers",
+        "Hobart Hurricanes"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 20, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
+    },
+    {
+      "id": "900e2e65-ac60-4d50-bbbb-719af33f1e9b",
+      "name": "Melbourne Stars vs Brisbane Heat, 8th Match, Big Bash League 2026-27",
+      "time": 1797840900000,
+      "venue": "Junction Oval, Melbourne",
+      "teams": [
+        "Melbourne Stars",
+        "Brisbane Heat"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 21, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": true
+    },
+    {
+      "id": "66ef04ef-3de0-45ac-b952-ea3adf2a1296",
+      "name": "Sydney Sixers vs Melbourne Renegades, 9th Match, Big Bash League 2026-27",
+      "time": 1797927300000,
+      "venue": "Sydney Cricket Ground, Sydney",
+      "teams": [
+        "Sydney Sixers",
+        "Melbourne Renegades"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 22, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
+    },
+    {
+      "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08",
+      "name": "Adelaide Strikers vs Sydney Thunder, 10th Match, Big Bash League 2026-27",
+      "time": 1798013700000,
+      "venue": "Adelaide Oval, Adelaide",
+      "teams": [
+        "Adelaide Strikers",
+        "Sydney Thunder"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 23, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
+    },
+    {
+      "id": "037e2987-ba66-4727-a989-fe39744ba201",
+      "name": "Melbourne Renegades vs Hobart Hurricanes, 11th Match, Big Bash League 2026-27",
+      "time": 1798100100000,
+      "venue": "Junction Oval, Melbourne",
+      "teams": [
+        "Melbourne Renegades",
+        "Hobart Hurricanes"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 24, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
+    },
+    {
+      "id": "367da571-b359-46b1-a429-a22d10786eb4",
+      "name": "Sydney Sixers vs Brisbane Heat, 12th Match, Big Bash League 2026-27",
+      "time": 1798268400000,
+      "venue": "Sydney Cricket Ground, Sydney",
+      "teams": [
+        "Sydney Sixers",
+        "Brisbane Heat"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 26, 07:00 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": true
+    },
+    {
+      "id": "7938840e-ef01-4724-acbb-271c992160e9",
+      "name": "Perth Scorchers vs Melbourne Stars, 13th Match, Big Bash League 2026-27",
+      "time": 1798280100000,
+      "venue": "Perth Stadium, Perth",
+      "teams": [
+        "Perth Scorchers",
+        "Melbourne Stars"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 26, 10:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
+    }
+  ],
+  "results": [
+    {
+      "id": "37d90eef-5efa-4be7-9022-a3c6b1dc3de6",
+      "name": "Melbourne Renegades vs Perth Scorchers, 1st Match, Big Bash League 2026-27",
+      "time": 1797062400000,
+      "venue": "MA Chidambaram Stadium, Chennai",
+      "teams": [
+        "Melbourne Renegades",
+        "Perth Scorchers"
+      ],
+      "isFinal": false,
+      "status": "Perth Scorchers won by 4 wkts",
+      "result": {
+        "type": "win",
+        "winner": "Perth Scorchers"
+      },
+      "innings": [
+        {
+          "team": "Melbourne Renegades",
+          "r": 163,
+          "w": 6,
+          "overs": "20.0"
+        }
+      ],
+      "familyDerby": false
+    }
+  ]
 }
