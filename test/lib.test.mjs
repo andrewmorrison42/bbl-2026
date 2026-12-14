@@ -99,3 +99,17 @@ test('dashboard uses scorecard player stats', () => {
   assert.equal(d.family[0].pos, 1);
   assert.equal(d.results.length, 1);
 });
+
+test('config.json is valid and every family team is a BBL club', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const text = await readFile(new URL('../config.json', import.meta.url), 'utf8');
+  let config;
+  try {
+    config = JSON.parse(text);
+  } catch (err) {
+    assert.fail(`config.json is not valid JSON (check for a missing comma): ${err.message}`);
+  }
+  for (const f of config.family ?? []) {
+    assert.ok(canonicalTeam(f.team), `"${f.team}" (for ${f.name}) isn't one of the 8 BBL teams`);
+  }
+});

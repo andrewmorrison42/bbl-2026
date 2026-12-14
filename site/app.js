@@ -2,7 +2,7 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const ordinal = (n) => n + (['th', 'st', 'nd', 'rd'][(n % 100 > 10 && n % 100 < 14) || n % 10 > 3 ? 0 : n % 10]);
 const signed = (n, d = 3) => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n).toFixed(d);
-const SERIES = ['var(--series-1)', 'var(--series-2)', 'var(--series-3)', 'var(--series-4)'];
+const SERIES = [1, 2, 3, 4, 5, 6, 7, 8].map((i) => `var(--series-${i})`);
 
 let D; // dashboard data
 const team = (name) => D.teams.find((t) => t.name === name) ?? { name, short: name, colour: 'var(--muted)' };
@@ -106,7 +106,7 @@ const svgPoint = (svg, evt) => {
 /* ---------- Ladder race: one line per family team ---------- */
 function renderRace() {
   const el = $('race');
-  const fam = [...new Map(D.family.map((f) => [f.team, f])).values()].slice(0, 4);
+  const fam = [...new Map(D.family.map((f) => [f.team, f])).values()].slice(0, 8);
   const rows = fam.map((f, i) => ({ ...D.ladder.find((r) => r.team === f.team), owner: f.name, c: SERIES[i] }));
   if (!rows.some((r) => r.race.length)) { el.innerHTML = '<p class="empty">The race starts after the first game.</p>'; return; }
 
