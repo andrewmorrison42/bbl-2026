@@ -370,7 +370,7 @@
       "id": "e01f767b-f3d2-4b49-94f8-68e5eb2124e1",
       "name": "Brisbane Heat vs Sydney Sixers, 2nd Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 15, 08:15 GMT",
+      "status": "Sydney Sixers won by 56 runs",
       "venue": "The Gabba, Brisbane",
       "date": "2026-12-15",
       "dateTimeGMT": "2026-12-15T08:15:00",
@@ -390,11 +390,11 @@
           "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "3372d83a-023e-4723-8b46-6978778cbe5d",
