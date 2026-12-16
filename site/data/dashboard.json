@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:48:44.082Z",
+  "generatedAt": "2026-12-16T18:59:32.983Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -139,22 +139,28 @@
       "pos": 6,
       "pts": 0,
       "w": 0,
-      "l": 0,
+      "l": 1,
       "nr": 0,
-      "p": 0,
-      "nrr": 0,
-      "form": [],
+      "p": 1,
+      "nrr": -0.9000000000000004,
+      "form": [
+        {
+          "code": "L",
+          "opp": "Adelaide Strikers",
+          "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515"
+        }
+      ],
       "next": {
-        "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515",
-        "name": "Sydney Thunder vs Adelaide Strikers, 3rd Match, Big Bash League 2026-27",
-        "time": 1797408900000,
-        "venue": "Manuka Oval, Canberra",
+        "id": "e6d01541-d989-4774-8bcd-7fd46eded483",
+        "name": "Sydney Thunder vs Sydney Sixers, 6th Match, Big Bash League 2026-27",
+        "time": 1797668100000,
+        "venue": "Sydney Showground Stadium, Sydney",
         "teams": [
           "Sydney Thunder",
-          "Adelaide Strikers"
+          "Sydney Sixers"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 16, 08:15 GMT",
+        "status": "Match starts at Dec 19, 08:15 GMT",
         "result": null,
         "innings": []
       }
@@ -241,15 +247,23 @@
     },
     {
       "team": "Adelaide Strikers",
-      "p": 0,
-      "w": 0,
+      "p": 1,
+      "w": 1,
       "l": 0,
       "t": 0,
       "nr": 0,
-      "pts": 0,
-      "nrr": 0,
-      "form": [],
-      "race": [],
+      "pts": 2,
+      "nrr": 0.9000000000000004,
+      "form": [
+        {
+          "code": "W",
+          "opp": "Sydney Thunder",
+          "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515"
+        }
+      ],
+      "race": [
+        2
+      ],
       "pos": 3,
       "owners": []
     },
@@ -287,15 +301,23 @@
     },
     {
       "team": "Sydney Thunder",
-      "p": 0,
+      "p": 1,
       "w": 0,
-      "l": 0,
+      "l": 1,
       "t": 0,
       "nr": 0,
       "pts": 0,
-      "nrr": 0,
-      "form": [],
-      "race": [],
+      "nrr": -0.9000000000000004,
+      "form": [
+        {
+          "code": "L",
+          "opp": "Adelaide Strikers",
+          "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515"
+        }
+      ],
+      "race": [
+        0
+      ],
       "pos": 6,
       "owners": [
         "THEO"
@@ -350,12 +372,34 @@
   ],
   "teamStats": {
     "Adelaide Strikers": {
-      "sixes": null,
-      "topRuns": null,
-      "topWickets": null,
-      "topSixes": null,
-      "highest": null,
-      "biggestWin": null
+      "sixes": 11,
+      "topRuns": {
+        "name": "Matthew Short",
+        "r": 78,
+        "games": 1
+      },
+      "topWickets": {
+        "name": "Haris Rauf",
+        "w": 5,
+        "r": 32,
+        "games": 1
+      },
+      "topSixes": {
+        "name": "Matthew Short",
+        "sixes": 5
+      },
+      "highest": {
+        "r": 223,
+        "w": 3,
+        "vs": "Sydney Thunder"
+      },
+      "biggestWin": {
+        "runs": {
+          "value": 18,
+          "vs": "Sydney Thunder"
+        },
+        "wickets": null
+      }
     },
     "Brisbane Heat": {
       "sixes": 10,
@@ -482,11 +526,27 @@
       }
     },
     "Sydney Thunder": {
-      "sixes": null,
-      "topRuns": null,
-      "topWickets": null,
-      "topSixes": null,
-      "highest": null,
+      "sixes": 7,
+      "topRuns": {
+        "name": "David Warner",
+        "r": 76,
+        "games": 1
+      },
+      "topWickets": {
+        "name": "Trent Boult",
+        "w": 1,
+        "r": 43,
+        "games": 1
+      },
+      "topSixes": {
+        "name": "Cameron Bancroft",
+        "sixes": 3
+      },
+      "highest": {
+        "r": 205,
+        "w": 8,
+        "vs": "Adelaide Strikers"
+      },
       "biggestWin": null
     }
   },
@@ -520,11 +580,11 @@
       "vs": "Brisbane Heat"
     },
     "bestBowling": {
-      "name": "Jack Edwards",
-      "w": 3,
-      "r": 31,
-      "team": "Sydney Sixers",
-      "vs": "Brisbane Heat"
+      "name": "Haris Rauf",
+      "w": 5,
+      "r": 32,
+      "team": "Adelaide Strikers",
+      "vs": "Sydney Thunder"
     },
     "mostSixesMatch": {
       "value": 20,
@@ -535,21 +595,6 @@
     }
   },
   "upcoming": [
-    {
-      "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515",
-      "name": "Sydney Thunder vs Adelaide Strikers, 3rd Match, Big Bash League 2026-27",
-      "time": 1797408900000,
-      "venue": "Manuka Oval, Canberra",
-      "teams": [
-        "Sydney Thunder",
-        "Adelaide Strikers"
-      ],
-      "isFinal": false,
-      "status": "Match starts at Dec 16, 08:15 GMT",
-      "result": null,
-      "innings": [],
-      "familyDerby": false
-    },
     {
       "id": "e98dc474-0a03-42c3-b3ad-98d4130a545c",
       "name": "Hobart Hurricanes vs Brisbane Heat, 4th Match, Big Bash League 2026-27",
@@ -714,9 +759,55 @@
       "result": null,
       "innings": [],
       "familyDerby": false
+    },
+    {
+      "id": "2d49471a-aa74-4ab0-b901-11c80f044013",
+      "name": "Brisbane Heat vs Adelaide Strikers, 15th Match, Big Bash League 2026-27",
+      "time": 1798445700000,
+      "venue": "The Gabba, Brisbane",
+      "teams": [
+        "Brisbane Heat",
+        "Adelaide Strikers"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 28, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
     }
   ],
   "results": [
+    {
+      "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515",
+      "name": "Sydney Thunder vs Adelaide Strikers, 3rd Match, Big Bash League 2026-27",
+      "time": 1797408900000,
+      "venue": "Manuka Oval, Canberra",
+      "teams": [
+        "Sydney Thunder",
+        "Adelaide Strikers"
+      ],
+      "isFinal": false,
+      "status": "Adelaide Strikers won by 18 runs",
+      "result": {
+        "type": "win",
+        "winner": "Adelaide Strikers"
+      },
+      "innings": [
+        {
+          "team": "Adelaide Strikers",
+          "r": 223,
+          "w": 3,
+          "overs": "20.0"
+        },
+        {
+          "team": "Sydney Thunder",
+          "r": 205,
+          "w": 8,
+          "overs": "20.0"
+        }
+      ],
+      "familyDerby": false
+    },
     {
       "id": "e01f767b-f3d2-4b49-94f8-68e5eb2124e1",
       "name": "Brisbane Heat vs Sydney Sixers, 2nd Match, Big Bash League 2026-27",
