@@ -2,18 +2,15 @@ name: Update BBL dashboard
 
 on:
   schedule:
-    # Every 2 hours. Most runs make 0 API calls; calls only happen when a game
-    # should have finished or the fixture list is over 12 hours old.
-    - cron: '23 */2 * * *'
+    # GitHub runs schedules on a best-effort basis and often skips some, so
+    # there are plenty of chances. Most runs make 0 API calls: a call happens
+    # only when a game should have finished or the fixture list is >12h old.
+    - cron: '23 * * * *'      # hourly
+    - cron: '7,37 12-14 * * *' # extra checks after the usual 08:15 UTC start finishes
   workflow_dispatch:
   push:
     branches: [main]
     paths: ['site/**', 'scripts/**', 'config.json', '.github/workflows/update.yml']
-
-permissions:
-  contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: bbl-update
@@ -22,9 +19,8 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
 
@@ -55,6 +51,7 @@ jobs:
             echo "No data changes"
           else
             git commit -m "Update BBL data"
+            git pull --rebase --quiet origin main
             git push
           fi
 
@@ -62,5 +59,19 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+
+  # Deploying in a separate job (GitHub's recommended layout) avoids the
+  # "No artifacts named github-pages were found" race seen when upload and
+  # deploy ran back to back in one job.
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
