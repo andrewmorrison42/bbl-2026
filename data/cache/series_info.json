@@ -1255,7 +1255,7 @@
       "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515",
       "name": "Sydney Thunder vs Adelaide Strikers, 3rd Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 16, 08:15 GMT",
+      "status": "Adelaide Strikers won by 18 runs",
       "venue": "Manuka Oval, Canberra",
       "date": "2026-12-16",
       "dateTimeGMT": "2026-12-16T08:15:00",
@@ -1275,11 +1275,11 @@
           "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "037e2987-ba66-4727-a989-fe39744ba201",
