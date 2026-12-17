@@ -780,7 +780,7 @@
       "id": "e98dc474-0a03-42c3-b3ad-98d4130a545c",
       "name": "Hobart Hurricanes vs Brisbane Heat, 4th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 17, 08:15 GMT",
+      "status": "Brisbane Heat opt to bowl",
       "venue": "Bellerive Oval, Hobart",
       "date": "2026-12-17",
       "dateTimeGMT": "2026-12-17T08:15:00",
@@ -800,10 +800,10 @@
           "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": false,
+      "matchStarted": true,
       "matchEnded": false
     },
     {

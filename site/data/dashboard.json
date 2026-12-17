@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:59:32.983Z",
+  "generatedAt": "2026-12-17T10:11:10.394Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -96,7 +96,7 @@
           "Brisbane Heat"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 17, 08:15 GMT",
+        "status": "Brisbane Heat opt to bowl",
         "result": null,
         "innings": []
       }
@@ -128,7 +128,7 @@
           "Brisbane Heat"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 17, 08:15 GMT",
+        "status": "Brisbane Heat opt to bowl",
         "result": null,
         "innings": []
       }
@@ -605,7 +605,7 @@
         "Brisbane Heat"
       ],
       "isFinal": false,
-      "status": "Match starts at Dec 17, 08:15 GMT",
+      "status": "Brisbane Heat opt to bowl",
       "result": null,
       "innings": [],
       "familyDerby": true
