@@ -1,0 +1,48 @@
+{
+  "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c",
+  "name": "Melbourne Stars vs Adelaide Strikers, 5th Match, Big Bash League 2026-27",
+  "matchType": "t20",
+  "status": "Melbourne Stars won by 5 wkts",
+  "venue": "Melbourne Cricket Ground, Melbourne",
+  "date": "2026-12-18",
+  "dateTimeGMT": "2026-12-18T08:15:00",
+  "teams": [
+    "Melbourne Stars",
+    "Adelaide Strikers"
+  ],
+  "teamInfo": [
+    {
+      "name": "Adelaide Strikers",
+      "shortname": "ADS",
+      "img": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=48"
+    },
+    {
+      "name": "Melbourne Stars",
+      "shortname": "MLS",
+      "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+    }
+  ],
+  "score": [
+    {
+      "r": 155,
+      "w": 5,
+      "o": 20,
+      "inning": "Adelaide Strikers Inning 1"
+    },
+    {
+      "r": 157,
+      "w": 5,
+      "o": 19.2,
+      "inning": "Melbourne Stars Inning 1"
+    }
+  ],
+  "tossWinner": "melbourne stars",
+  "tossChoice": "bowl",
+  "matchWinner": "Melbourne Stars",
+  "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2",
+  "fantasyEnabled": false,
+  "bbbEnabled": false,
+  "hasSquad": false,
+  "matchStarted": true,
+  "matchEnded": true
+}

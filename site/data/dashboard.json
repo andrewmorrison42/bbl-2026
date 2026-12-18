@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:44:59.880Z",
+  "generatedAt": "2026-12-18T15:53:04.976Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -52,25 +52,31 @@
     {
       "name": "GRETA",
       "team": "Melbourne Stars",
-      "pos": 5,
-      "pts": 0,
-      "w": 0,
+      "pos": 3,
+      "pts": 2,
+      "w": 1,
       "l": 0,
       "nr": 0,
-      "p": 0,
-      "nrr": 0,
-      "form": [],
+      "p": 1,
+      "nrr": 0.3706896551724146,
+      "form": [
+        {
+          "code": "W",
+          "opp": "Adelaide Strikers",
+          "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c"
+        }
+      ],
       "next": {
-        "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c",
-        "name": "Melbourne Stars vs Adelaide Strikers, 5th Match, Big Bash League 2026-27",
-        "time": 1797581700000,
-        "venue": "Melbourne Cricket Ground, Melbourne",
+        "id": "900e2e65-ac60-4d50-bbbb-719af33f1e9b",
+        "name": "Melbourne Stars vs Brisbane Heat, 8th Match, Big Bash League 2026-27",
+        "time": 1797840900000,
+        "venue": "Junction Oval, Melbourne",
         "teams": [
           "Melbourne Stars",
-          "Adelaide Strikers"
+          "Brisbane Heat"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 18, 08:15 GMT",
+        "status": "Match starts at Dec 21, 08:15 GMT",
         "result": null,
         "innings": []
       }
@@ -110,7 +116,7 @@
     {
       "name": "ABIGAIL",
       "team": "Brisbane Heat",
-      "pos": 4,
+      "pos": 5,
       "pts": 2,
       "w": 1,
       "l": 1,
@@ -257,25 +263,55 @@
       "owners": []
     },
     {
-      "team": "Adelaide Strikers",
+      "team": "Melbourne Stars",
       "p": 1,
       "w": 1,
       "l": 0,
       "t": 0,
       "nr": 0,
       "pts": 2,
-      "nrr": 0.9000000000000004,
+      "nrr": 0.3706896551724146,
       "form": [
         {
           "code": "W",
-          "opp": "Sydney Thunder",
-          "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515"
+          "opp": "Adelaide Strikers",
+          "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c"
         }
       ],
       "race": [
         2
       ],
       "pos": 3,
+      "owners": [
+        "GRETA"
+      ]
+    },
+    {
+      "team": "Adelaide Strikers",
+      "p": 2,
+      "w": 1,
+      "l": 1,
+      "t": 0,
+      "nr": 0,
+      "pts": 2,
+      "nrr": 0.24661016949152526,
+      "form": [
+        {
+          "code": "W",
+          "opp": "Sydney Thunder",
+          "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515"
+        },
+        {
+          "code": "L",
+          "opp": "Melbourne Stars",
+          "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c"
+        }
+      ],
+      "race": [
+        2,
+        2
+      ],
+      "pos": 4,
       "owners": []
     },
     {
@@ -303,25 +339,9 @@
         0,
         2
       ],
-      "pos": 4,
-      "owners": [
-        "ABIGAIL"
-      ]
-    },
-    {
-      "team": "Melbourne Stars",
-      "p": 0,
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "nr": 0,
-      "pts": 0,
-      "nrr": 0,
-      "form": [],
-      "race": [],
       "pos": 5,
       "owners": [
-        "GRETA"
+        "ABIGAIL"
       ]
     },
     {
@@ -504,8 +524,18 @@
       "topRuns": null,
       "topWickets": null,
       "topSixes": null,
-      "highest": null,
-      "biggestWin": null
+      "highest": {
+        "r": 157,
+        "w": 5,
+        "vs": "Adelaide Strikers"
+      },
+      "biggestWin": {
+        "runs": null,
+        "wickets": {
+          "value": 5,
+          "vs": "Adelaide Strikers"
+        }
+      }
     },
     "Perth Scorchers": {
       "sixes": 7,
@@ -611,8 +641,8 @@
     },
     "biggestWinWickets": {
       "value": 5,
-      "team": "Brisbane Heat",
-      "vs": "Hobart Hurricanes"
+      "team": "Melbourne Stars",
+      "vs": "Adelaide Strikers"
     },
     "topScore": {
       "name": "Josh Philippe",
@@ -637,21 +667,6 @@
     }
   },
   "upcoming": [
-    {
-      "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c",
-      "name": "Melbourne Stars vs Adelaide Strikers, 5th Match, Big Bash League 2026-27",
-      "time": 1797581700000,
-      "venue": "Melbourne Cricket Ground, Melbourne",
-      "teams": [
-        "Melbourne Stars",
-        "Adelaide Strikers"
-      ],
-      "isFinal": false,
-      "status": "Match starts at Dec 18, 08:15 GMT",
-      "result": null,
-      "innings": [],
-      "familyDerby": false
-    },
     {
       "id": "e6d01541-d989-4774-8bcd-7fd46eded483",
       "name": "Sydney Thunder vs Sydney Sixers, 6th Match, Big Bash League 2026-27",
@@ -816,9 +831,55 @@
       "result": null,
       "innings": [],
       "familyDerby": true
+    },
+    {
+      "id": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+      "name": "Perth Scorchers vs Sydney Thunder, 17th Match, Big Bash League 2026-27",
+      "time": 1798618500000,
+      "venue": "Perth Stadium, Perth",
+      "teams": [
+        "Perth Scorchers",
+        "Sydney Thunder"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 30, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
     }
   ],
   "results": [
+    {
+      "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c",
+      "name": "Melbourne Stars vs Adelaide Strikers, 5th Match, Big Bash League 2026-27",
+      "time": 1797581700000,
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "teams": [
+        "Melbourne Stars",
+        "Adelaide Strikers"
+      ],
+      "isFinal": false,
+      "status": "Melbourne Stars won by 5 wkts",
+      "result": {
+        "type": "win",
+        "winner": "Melbourne Stars"
+      },
+      "innings": [
+        {
+          "team": "Adelaide Strikers",
+          "r": 155,
+          "w": 5,
+          "overs": "20.0"
+        },
+        {
+          "team": "Melbourne Stars",
+          "r": 157,
+          "w": 5,
+          "overs": "19.2"
+        }
+      ],
+      "familyDerby": false
+    },
     {
       "id": "e98dc474-0a03-42c3-b3ad-98d4130a545c",
       "name": "Hobart Hurricanes vs Brisbane Heat, 4th Match, Big Bash League 2026-27",

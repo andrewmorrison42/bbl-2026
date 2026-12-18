@@ -75,7 +75,7 @@
       "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c",
       "name": "Melbourne Stars vs Adelaide Strikers, 5th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 18, 08:15 GMT",
+      "status": "Melbourne Stars won by 5 wkts",
       "venue": "Melbourne Cricket Ground, Melbourne",
       "date": "2026-12-18",
       "dateTimeGMT": "2026-12-18T08:15:00",
@@ -98,8 +98,8 @@
       "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "89bace87-b2d9-4685-b4d8-0c50e03743ea",
