@@ -15,12 +15,24 @@ const formPills = (form) =>
     .join('')}</span>`;
 const owners = (names) => names.map((n) => `<span class="owner">${esc(n)}</span>`).join('');
 
+let lastLoad = 0;
 async function load() {
-  const res = await fetch(`data/dashboard.json?ts=${Date.now()}`);
+  lastLoad = Date.now();
+  const res = await fetch(`data/dashboard.json?ts=${Date.now()}`, { cache: 'no-store' });
   if (!res.ok) throw new Error(`No data yet (${res.status})`);
-  D = await res.json();
+  const next = await res.json();
+  if (D && next.generatedAt === D.generatedAt) return; // nothing new
+  D = next;
   render();
 }
+
+// A tab or home-screen icon left open overnight would otherwise keep showing
+// old data: re-check whenever the page comes back into view, and every 10 min.
+const refresh = () => { if (Date.now() - lastLoad > 60e3) load().catch(() => {}); };
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refresh(); });
+window.addEventListener('pageshow', (e) => { if (e.persisted) refresh(); });
+window.addEventListener('focus', refresh);
+setInterval(() => { if (document.visibilityState === 'visible') refresh(); }, 10 * 60e3);
 
 function render() {
   document.title = D.title;
