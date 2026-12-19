@@ -95,7 +95,7 @@
           "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
