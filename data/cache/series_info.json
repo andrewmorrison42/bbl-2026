@@ -635,7 +635,7 @@
       "id": "e6d01541-d989-4774-8bcd-7fd46eded483",
       "name": "Sydney Thunder vs Sydney Sixers, 6th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 19, 08:15 GMT",
+      "status": "Sydney Thunder won by 5 runs (DLS method), 17 Overs game due to rain, target 169",
       "venue": "Sydney Showground Stadium, Sydney",
       "date": "2026-12-19",
       "dateTimeGMT": "2026-12-19T08:15:00",
@@ -658,8 +658,8 @@
       "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "d3eb24eb-5f04-466f-b130-835f0806f3f9",
