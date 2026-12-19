@@ -1,0 +1,48 @@
+{
+  "id": "e6d01541-d989-4774-8bcd-7fd46eded483",
+  "name": "Sydney Thunder vs Sydney Sixers, 6th Match, Big Bash League 2026-27",
+  "matchType": "t20",
+  "status": "Sydney Thunder won by 5 runs (DLS method), 17 Overs game due to rain, target 169",
+  "venue": "Sydney Showground Stadium, Sydney",
+  "date": "2026-12-19",
+  "dateTimeGMT": "2026-12-19T08:15:00",
+  "teams": [
+    "Sydney Thunder",
+    "Sydney Sixers"
+  ],
+  "teamInfo": [
+    {
+      "name": "Sydney Sixers",
+      "shortname": "SYS",
+      "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
+    },
+    {
+      "name": "Sydney Thunder",
+      "shortname": "SYT",
+      "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
+    }
+  ],
+  "score": [
+    {
+      "r": 163,
+      "w": 6,
+      "o": 17,
+      "inning": "Sydney Thunder Inning 1"
+    },
+    {
+      "r": 163,
+      "w": 7,
+      "o": 17,
+      "inning": "Sydney Sixers Inning 1"
+    }
+  ],
+  "tossWinner": "sydney sixers",
+  "tossChoice": "bowl",
+  "matchWinner": "Sydney Thunder",
+  "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2",
+  "fantasyEnabled": false,
+  "bbbEnabled": false,
+  "hasSquad": false,
+  "matchStarted": true,
+  "matchEnded": true
+}

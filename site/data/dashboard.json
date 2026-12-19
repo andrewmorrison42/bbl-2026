@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:53:04.976Z",
+  "generatedAt": "2026-12-19T13:25:44.798Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -84,7 +84,7 @@
     {
       "name": "ANDY",
       "team": "Hobart Hurricanes",
-      "pos": 6,
+      "pos": 7,
       "pts": 0,
       "w": 0,
       "l": 1,
@@ -116,7 +116,7 @@
     {
       "name": "ABIGAIL",
       "team": "Brisbane Heat",
-      "pos": 5,
+      "pos": 6,
       "pts": 2,
       "w": 1,
       "l": 1,
@@ -153,31 +153,36 @@
     {
       "name": "THEO",
       "team": "Sydney Thunder",
-      "pos": 7,
-      "pts": 0,
-      "w": 0,
+      "pos": 5,
+      "pts": 2,
+      "w": 1,
       "l": 1,
       "nr": 0,
-      "p": 1,
-      "nrr": -0.9000000000000004,
+      "p": 2,
+      "nrr": -0.48648648648648596,
       "form": [
         {
           "code": "L",
           "opp": "Adelaide Strikers",
           "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515"
+        },
+        {
+          "code": "W",
+          "opp": "Sydney Sixers",
+          "id": "e6d01541-d989-4774-8bcd-7fd46eded483"
         }
       ],
       "next": {
-        "id": "e6d01541-d989-4774-8bcd-7fd46eded483",
-        "name": "Sydney Thunder vs Sydney Sixers, 6th Match, Big Bash League 2026-27",
-        "time": 1797668100000,
-        "venue": "Sydney Showground Stadium, Sydney",
+        "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08",
+        "name": "Adelaide Strikers vs Sydney Thunder, 10th Match, Big Bash League 2026-27",
+        "time": 1798013700000,
+        "venue": "Adelaide Oval, Adelaide",
         "teams": [
-          "Sydney Thunder",
-          "Sydney Sixers"
+          "Adelaide Strikers",
+          "Sydney Thunder"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 19, 08:15 GMT",
+        "status": "Match starts at Dec 23, 08:15 GMT",
         "result": null,
         "innings": []
       }
@@ -188,28 +193,33 @@
       "pos": 1,
       "pts": 2,
       "w": 1,
-      "l": 0,
+      "l": 1,
       "nr": 0,
-      "p": 1,
-      "nrr": 2.8000000000000007,
+      "p": 2,
+      "nrr": 1.5135135135135123,
       "form": [
         {
           "code": "W",
           "opp": "Brisbane Heat",
           "id": "e01f767b-f3d2-4b49-94f8-68e5eb2124e1"
+        },
+        {
+          "code": "L",
+          "opp": "Sydney Thunder",
+          "id": "e6d01541-d989-4774-8bcd-7fd46eded483"
         }
       ],
       "next": {
-        "id": "e6d01541-d989-4774-8bcd-7fd46eded483",
-        "name": "Sydney Thunder vs Sydney Sixers, 6th Match, Big Bash League 2026-27",
-        "time": 1797668100000,
-        "venue": "Sydney Showground Stadium, Sydney",
+        "id": "66ef04ef-3de0-45ac-b952-ea3adf2a1296",
+        "name": "Sydney Sixers vs Melbourne Renegades, 9th Match, Big Bash League 2026-27",
+        "time": 1797927300000,
+        "venue": "Sydney Cricket Ground, Sydney",
         "teams": [
-          "Sydney Thunder",
-          "Sydney Sixers"
+          "Sydney Sixers",
+          "Melbourne Renegades"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 19, 08:15 GMT",
+        "status": "Match starts at Dec 22, 08:15 GMT",
         "result": null,
         "innings": []
       }
@@ -218,21 +228,27 @@
   "ladder": [
     {
       "team": "Sydney Sixers",
-      "p": 1,
+      "p": 2,
       "w": 1,
-      "l": 0,
+      "l": 1,
       "t": 0,
       "nr": 0,
       "pts": 2,
-      "nrr": 2.8000000000000007,
+      "nrr": 1.5135135135135123,
       "form": [
         {
           "code": "W",
           "opp": "Brisbane Heat",
           "id": "e01f767b-f3d2-4b49-94f8-68e5eb2124e1"
+        },
+        {
+          "code": "L",
+          "opp": "Sydney Thunder",
+          "id": "e6d01541-d989-4774-8bcd-7fd46eded483"
         }
       ],
       "race": [
+        2,
         2
       ],
       "pos": 1,
@@ -315,6 +331,36 @@
       "owners": []
     },
     {
+      "team": "Sydney Thunder",
+      "p": 2,
+      "w": 1,
+      "l": 1,
+      "t": 0,
+      "nr": 0,
+      "pts": 2,
+      "nrr": -0.48648648648648596,
+      "form": [
+        {
+          "code": "L",
+          "opp": "Adelaide Strikers",
+          "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515"
+        },
+        {
+          "code": "W",
+          "opp": "Sydney Sixers",
+          "id": "e6d01541-d989-4774-8bcd-7fd46eded483"
+        }
+      ],
+      "race": [
+        0,
+        2
+      ],
+      "pos": 5,
+      "owners": [
+        "THEO"
+      ]
+    },
+    {
       "team": "Brisbane Heat",
       "p": 2,
       "w": 1,
@@ -339,7 +385,7 @@
         0,
         2
       ],
-      "pos": 5,
+      "pos": 6,
       "owners": [
         "ABIGAIL"
       ]
@@ -363,33 +409,9 @@
       "race": [
         0
       ],
-      "pos": 6,
-      "owners": [
-        "ANDY"
-      ]
-    },
-    {
-      "team": "Sydney Thunder",
-      "p": 1,
-      "w": 0,
-      "l": 1,
-      "t": 0,
-      "nr": 0,
-      "pts": 0,
-      "nrr": -0.9000000000000004,
-      "form": [
-        {
-          "code": "L",
-          "opp": "Adelaide Strikers",
-          "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515"
-        }
-      ],
-      "race": [
-        0
-      ],
       "pos": 7,
       "owners": [
-        "THEO"
+        "ANDY"
       ]
     },
     {
@@ -619,7 +641,13 @@
         "w": 8,
         "vs": "Adelaide Strikers"
       },
-      "biggestWin": null
+      "biggestWin": {
+        "runs": {
+          "value": 5,
+          "vs": "Sydney Sixers"
+        },
+        "wickets": null
+      }
     }
   },
   "records": {
@@ -667,21 +695,6 @@
     }
   },
   "upcoming": [
-    {
-      "id": "e6d01541-d989-4774-8bcd-7fd46eded483",
-      "name": "Sydney Thunder vs Sydney Sixers, 6th Match, Big Bash League 2026-27",
-      "time": 1797668100000,
-      "venue": "Sydney Showground Stadium, Sydney",
-      "teams": [
-        "Sydney Thunder",
-        "Sydney Sixers"
-      ],
-      "isFinal": false,
-      "status": "Match starts at Dec 19, 08:15 GMT",
-      "result": null,
-      "innings": [],
-      "familyDerby": true
-    },
     {
       "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f",
       "name": "Perth Scorchers vs Hobart Hurricanes, 7th Match, Big Bash League 2026-27",
@@ -846,9 +859,55 @@
       "result": null,
       "innings": [],
       "familyDerby": false
+    },
+    {
+      "id": "880a7f9c-6325-41c3-ad82-24244526a560",
+      "name": "Adelaide Strikers vs Melbourne Stars, 18th Match, Big Bash League 2026-27",
+      "time": 1798704900000,
+      "venue": "Adelaide Oval, Adelaide",
+      "teams": [
+        "Adelaide Strikers",
+        "Melbourne Stars"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Dec 31, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
     }
   ],
   "results": [
+    {
+      "id": "e6d01541-d989-4774-8bcd-7fd46eded483",
+      "name": "Sydney Thunder vs Sydney Sixers, 6th Match, Big Bash League 2026-27",
+      "time": 1797668100000,
+      "venue": "Sydney Showground Stadium, Sydney",
+      "teams": [
+        "Sydney Thunder",
+        "Sydney Sixers"
+      ],
+      "isFinal": false,
+      "status": "Sydney Thunder won by 5 runs (DLS method), 17 Overs game due to rain, target 169",
+      "result": {
+        "type": "win",
+        "winner": "Sydney Thunder"
+      },
+      "innings": [
+        {
+          "team": "Sydney Thunder",
+          "r": 163,
+          "w": 6,
+          "overs": "17.0"
+        },
+        {
+          "team": "Sydney Sixers",
+          "r": 163,
+          "w": 7,
+          "overs": "17.0"
+        }
+      ],
+      "familyDerby": true
+    },
     {
       "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c",
       "name": "Melbourne Stars vs Adelaide Strikers, 5th Match, Big Bash League 2026-27",
