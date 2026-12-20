@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:28:21.365Z",
+  "generatedAt": "2026-12-20T15:20:42.087Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -84,31 +84,36 @@
     {
       "name": "ANDY",
       "team": "Hobart Hurricanes",
-      "pos": 7,
+      "pos": 8,
       "pts": 0,
       "w": 0,
-      "l": 1,
+      "l": 2,
       "nr": 0,
-      "p": 1,
-      "nrr": -0.32241379310344875,
+      "p": 2,
+      "nrr": -1.495,
       "form": [
         {
           "code": "L",
           "opp": "Brisbane Heat",
           "id": "e98dc474-0a03-42c3-b3ad-98d4130a545c"
+        },
+        {
+          "code": "L",
+          "opp": "Perth Scorchers",
+          "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f"
         }
       ],
       "next": {
-        "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f",
-        "name": "Perth Scorchers vs Hobart Hurricanes, 7th Match, Big Bash League 2026-27",
-        "time": 1797754500000,
-        "venue": "Perth Stadium, Perth",
+        "id": "037e2987-ba66-4727-a989-fe39744ba201",
+        "name": "Melbourne Renegades vs Hobart Hurricanes, 11th Match, Big Bash League 2026-27",
+        "time": 1798100100000,
+        "venue": "Junction Oval, Melbourne",
         "teams": [
-          "Perth Scorchers",
+          "Melbourne Renegades",
           "Hobart Hurricanes"
         ],
         "isFinal": false,
-        "status": "Perth Scorchers opt to bowl",
+        "status": "Match starts at Dec 24, 08:15 GMT",
         "result": null,
         "innings": []
       }
@@ -190,7 +195,7 @@
     {
       "name": "CORA",
       "team": "Sydney Sixers",
-      "pos": 1,
+      "pos": 2,
       "pts": 2,
       "w": 1,
       "l": 1,
@@ -227,6 +232,34 @@
   ],
   "ladder": [
     {
+      "team": "Perth Scorchers",
+      "p": 2,
+      "w": 2,
+      "l": 0,
+      "t": 0,
+      "nr": 0,
+      "pts": 4,
+      "nrr": 2.0400793650793654,
+      "form": [
+        {
+          "code": "W",
+          "opp": "Melbourne Renegades",
+          "id": "37d90eef-5efa-4be7-9022-a3c6b1dc3de6"
+        },
+        {
+          "code": "W",
+          "opp": "Hobart Hurricanes",
+          "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f"
+        }
+      ],
+      "race": [
+        2,
+        4
+      ],
+      "pos": 1,
+      "owners": []
+    },
+    {
       "team": "Sydney Sixers",
       "p": 2,
       "w": 1,
@@ -251,32 +284,10 @@
         2,
         2
       ],
-      "pos": 1,
+      "pos": 2,
       "owners": [
         "CORA"
       ]
-    },
-    {
-      "team": "Perth Scorchers",
-      "p": 1,
-      "w": 1,
-      "l": 0,
-      "t": 0,
-      "nr": 0,
-      "pts": 2,
-      "nrr": 1.2214285714285715,
-      "form": [
-        {
-          "code": "W",
-          "opp": "Melbourne Renegades",
-          "id": "37d90eef-5efa-4be7-9022-a3c6b1dc3de6"
-        }
-      ],
-      "race": [
-        2
-      ],
-      "pos": 2,
-      "owners": []
     },
     {
       "team": "Melbourne Stars",
@@ -391,30 +402,6 @@
       ]
     },
     {
-      "team": "Hobart Hurricanes",
-      "p": 1,
-      "w": 0,
-      "l": 1,
-      "t": 0,
-      "nr": 0,
-      "pts": 0,
-      "nrr": -0.32241379310344875,
-      "form": [
-        {
-          "code": "L",
-          "opp": "Brisbane Heat",
-          "id": "e98dc474-0a03-42c3-b3ad-98d4130a545c"
-        }
-      ],
-      "race": [
-        0
-      ],
-      "pos": 7,
-      "owners": [
-        "ANDY"
-      ]
-    },
-    {
       "team": "Melbourne Renegades",
       "p": 1,
       "w": 0,
@@ -433,8 +420,38 @@
       "race": [
         0
       ],
-      "pos": 8,
+      "pos": 7,
       "owners": []
+    },
+    {
+      "team": "Hobart Hurricanes",
+      "p": 2,
+      "w": 0,
+      "l": 2,
+      "t": 0,
+      "nr": 0,
+      "pts": 0,
+      "nrr": -1.495,
+      "form": [
+        {
+          "code": "L",
+          "opp": "Brisbane Heat",
+          "id": "e98dc474-0a03-42c3-b3ad-98d4130a545c"
+        },
+        {
+          "code": "L",
+          "opp": "Perth Scorchers",
+          "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f"
+        }
+      ],
+      "race": [
+        0,
+        0
+      ],
+      "pos": 8,
+      "owners": [
+        "ANDY"
+      ]
     }
   ],
   "teamStats": {
@@ -584,8 +601,8 @@
       "biggestWin": {
         "runs": null,
         "wickets": {
-          "value": 4,
-          "vs": "Melbourne Renegades"
+          "value": 6,
+          "vs": "Hobart Hurricanes"
         }
       }
     },
@@ -658,9 +675,9 @@
       "vs": "Brisbane Heat"
     },
     "lowestAllOut": {
-      "r": 169,
-      "team": "Brisbane Heat",
-      "vs": "Sydney Sixers"
+      "r": 130,
+      "team": "Hobart Hurricanes",
+      "vs": "Perth Scorchers"
     },
     "biggestWinRuns": {
       "value": 56,
@@ -668,9 +685,9 @@
       "vs": "Brisbane Heat"
     },
     "biggestWinWickets": {
-      "value": 5,
-      "team": "Melbourne Stars",
-      "vs": "Adelaide Strikers"
+      "value": 6,
+      "team": "Perth Scorchers",
+      "vs": "Hobart Hurricanes"
     },
     "topScore": {
       "name": "Josh Philippe",
@@ -695,21 +712,6 @@
     }
   },
   "upcoming": [
-    {
-      "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f",
-      "name": "Perth Scorchers vs Hobart Hurricanes, 7th Match, Big Bash League 2026-27",
-      "time": 1797754500000,
-      "venue": "Perth Stadium, Perth",
-      "teams": [
-        "Perth Scorchers",
-        "Hobart Hurricanes"
-      ],
-      "isFinal": false,
-      "status": "Perth Scorchers opt to bowl",
-      "result": null,
-      "innings": [],
-      "familyDerby": false
-    },
     {
       "id": "900e2e65-ac60-4d50-bbbb-719af33f1e9b",
       "name": "Melbourne Stars vs Brisbane Heat, 8th Match, Big Bash League 2026-27",
@@ -874,9 +876,55 @@
       "result": null,
       "innings": [],
       "familyDerby": false
+    },
+    {
+      "id": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c",
+      "name": "Melbourne Renegades vs Sydney Sixers, 19th Match, Big Bash League 2026-27",
+      "time": 1798779600000,
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "teams": [
+        "Melbourne Renegades",
+        "Sydney Sixers"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Jan 01, 05:00 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
     }
   ],
   "results": [
+    {
+      "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f",
+      "name": "Perth Scorchers vs Hobart Hurricanes, 7th Match, Big Bash League 2026-27",
+      "time": 1797754500000,
+      "venue": "Perth Stadium, Perth",
+      "teams": [
+        "Perth Scorchers",
+        "Hobart Hurricanes"
+      ],
+      "isFinal": false,
+      "status": "Perth Scorchers won by 6 wkts",
+      "result": {
+        "type": "win",
+        "winner": "Perth Scorchers"
+      },
+      "innings": [
+        {
+          "team": "Hobart Hurricanes",
+          "r": 130,
+          "w": 10,
+          "overs": "18.4"
+        },
+        {
+          "team": "Perth Scorchers",
+          "r": 131,
+          "w": 4,
+          "overs": "14.0"
+        }
+      ],
+      "familyDerby": false
+    },
     {
       "id": "e6d01541-d989-4774-8bcd-7fd46eded483",
       "name": "Sydney Thunder vs Sydney Sixers, 6th Match, Big Bash League 2026-27",

@@ -1,0 +1,48 @@
+{
+  "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f",
+  "name": "Perth Scorchers vs Hobart Hurricanes, 7th Match, Big Bash League 2026-27",
+  "matchType": "t20",
+  "status": "Perth Scorchers won by 6 wkts",
+  "venue": "Perth Stadium, Perth",
+  "date": "2026-12-20",
+  "dateTimeGMT": "2026-12-20T08:15:00",
+  "teams": [
+    "Perth Scorchers",
+    "Hobart Hurricanes"
+  ],
+  "teamInfo": [
+    {
+      "name": "Hobart Hurricanes",
+      "shortname": "HBH",
+      "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+    },
+    {
+      "name": "Perth Scorchers",
+      "shortname": "PRS",
+      "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
+    }
+  ],
+  "score": [
+    {
+      "r": 130,
+      "w": 10,
+      "o": 18.4,
+      "inning": "Hobart Hurricanes Inning 1"
+    },
+    {
+      "r": 131,
+      "w": 4,
+      "o": 14,
+      "inning": "Perth Scorchers Inning 1"
+    }
+  ],
+  "tossWinner": "perth scorchers",
+  "tossChoice": "bowl",
+  "matchWinner": "Perth Scorchers",
+  "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2",
+  "fantasyEnabled": false,
+  "bbbEnabled": false,
+  "hasSquad": false,
+  "matchStarted": true,
+  "matchEnded": true
+}
