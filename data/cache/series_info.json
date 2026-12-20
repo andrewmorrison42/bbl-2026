@@ -930,7 +930,7 @@
       "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f",
       "name": "Perth Scorchers vs Hobart Hurricanes, 7th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Perth Scorchers opt to bowl",
+      "status": "Perth Scorchers won by 6 wkts",
       "venue": "Perth Stadium, Perth",
       "date": "2026-12-20",
       "dateTimeGMT": "2026-12-20T08:15:00",
@@ -954,7 +954,7 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "cbfba32e-af07-4f06-b530-b2211adad584",
