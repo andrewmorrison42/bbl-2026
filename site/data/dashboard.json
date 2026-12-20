@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:25:44.798Z",
+  "generatedAt": "2026-12-20T08:28:21.365Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -108,7 +108,7 @@
           "Hobart Hurricanes"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 20, 08:15 GMT",
+        "status": "Perth Scorchers opt to bowl",
         "result": null,
         "innings": []
       }
@@ -705,7 +705,7 @@
         "Hobart Hurricanes"
       ],
       "isFinal": false,
-      "status": "Match starts at Dec 20, 08:15 GMT",
+      "status": "Perth Scorchers opt to bowl",
       "result": null,
       "innings": [],
       "familyDerby": false
