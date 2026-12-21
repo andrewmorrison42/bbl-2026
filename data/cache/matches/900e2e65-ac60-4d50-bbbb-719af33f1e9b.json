@@ -1,0 +1,48 @@
+{
+  "id": "900e2e65-ac60-4d50-bbbb-719af33f1e9b",
+  "name": "Melbourne Stars vs Brisbane Heat, 8th Match, Big Bash League 2026-27",
+  "matchType": "t20",
+  "status": "Brisbane Heat won by 5 wkts",
+  "venue": "Junction Oval, Melbourne",
+  "date": "2026-12-21",
+  "dateTimeGMT": "2026-12-21T08:15:00",
+  "teams": [
+    "Melbourne Stars",
+    "Brisbane Heat"
+  ],
+  "teamInfo": [
+    {
+      "name": "Brisbane Heat",
+      "shortname": "BRH",
+      "img": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48"
+    },
+    {
+      "name": "Melbourne Stars",
+      "shortname": "MLS",
+      "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+    }
+  ],
+  "score": [
+    {
+      "r": 149,
+      "w": 10,
+      "o": 19.5,
+      "inning": "Melbourne Stars Inning 1"
+    },
+    {
+      "r": 152,
+      "w": 5,
+      "o": 18.1,
+      "inning": "Brisbane Heat Inning 1"
+    }
+  ],
+  "tossWinner": "brisbane heat",
+  "tossChoice": "bowl",
+  "matchWinner": "Brisbane Heat",
+  "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2",
+  "fantasyEnabled": false,
+  "bbbEnabled": false,
+  "hasSquad": false,
+  "matchStarted": true,
+  "matchEnded": true
+}

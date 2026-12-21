@@ -520,7 +520,7 @@
       "id": "900e2e65-ac60-4d50-bbbb-719af33f1e9b",
       "name": "Melbourne Stars vs Brisbane Heat, 8th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 21, 08:15 GMT",
+      "status": "Brisbane Heat won by 5 wkts",
       "venue": "Junction Oval, Melbourne",
       "date": "2026-12-21",
       "dateTimeGMT": "2026-12-21T08:15:00",
@@ -543,8 +543,8 @@
       "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "7e68c1b5-dfe8-438e-9432-7e0dfb14df71",
@@ -950,7 +950,7 @@
           "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
