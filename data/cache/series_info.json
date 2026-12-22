@@ -1135,7 +1135,7 @@
       "id": "66ef04ef-3de0-45ac-b952-ea3adf2a1296",
       "name": "Sydney Sixers vs Melbourne Renegades, 9th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 22, 08:15 GMT",
+      "status": "Melbourne Renegades won by 25 runs",
       "venue": "Sydney Cricket Ground, Sydney",
       "date": "2026-12-22",
       "dateTimeGMT": "2026-12-22T08:15:00",
@@ -1155,11 +1155,11 @@
           "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "cb4a99ca-9ae6-49e0-a9b3-eb83f0fe633a",
