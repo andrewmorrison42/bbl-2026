@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:10:38.099Z",
+  "generatedAt": "2026-12-23T15:53:40.824Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -126,7 +126,7 @@
     {
       "name": "ABIGAIL",
       "team": "Brisbane Heat",
-      "pos": 2,
+      "pos": 3,
       "pts": 4,
       "w": 2,
       "l": 1,
@@ -171,10 +171,10 @@
       "pos": 7,
       "pts": 2,
       "w": 1,
-      "l": 1,
+      "l": 2,
       "nr": 0,
-      "p": 2,
-      "nrr": -0.48648648648648596,
+      "p": 3,
+      "nrr": -0.7410141206675238,
       "form": [
         {
           "code": "L",
@@ -185,19 +185,24 @@
           "code": "W",
           "opp": "Sydney Sixers",
           "id": "e6d01541-d989-4774-8bcd-7fd46eded483"
+        },
+        {
+          "code": "L",
+          "opp": "Adelaide Strikers",
+          "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08"
         }
       ],
       "next": {
-        "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08",
-        "name": "Adelaide Strikers vs Sydney Thunder, 10th Match, Big Bash League 2026-27",
-        "time": 1798013700000,
-        "venue": "Adelaide Oval, Adelaide",
+        "id": "80718e75-246e-4bc0-a974-f7f27564031d",
+        "name": "Sydney Thunder vs Melbourne Renegades, 14th Match, Big Bash League 2026-27",
+        "time": 1798359300000,
+        "venue": "Sydney Showground Stadium, Sydney",
         "teams": [
-          "Adelaide Strikers",
-          "Sydney Thunder"
+          "Sydney Thunder",
+          "Melbourne Renegades"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 23, 08:15 GMT",
+        "status": "Match starts at Dec 27, 08:15 GMT",
         "result": null,
         "innings": []
       }
@@ -205,7 +210,7 @@
     {
       "name": "CORA",
       "team": "Sydney Sixers",
-      "pos": 3,
+      "pos": 4,
       "pts": 2,
       "w": 1,
       "l": 2,
@@ -275,6 +280,40 @@
       "owners": []
     },
     {
+      "team": "Adelaide Strikers",
+      "p": 3,
+      "w": 2,
+      "l": 1,
+      "t": 0,
+      "nr": 0,
+      "pts": 4,
+      "nrr": 0.5532571280119498,
+      "form": [
+        {
+          "code": "W",
+          "opp": "Sydney Thunder",
+          "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515"
+        },
+        {
+          "code": "L",
+          "opp": "Melbourne Stars",
+          "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c"
+        },
+        {
+          "code": "W",
+          "opp": "Sydney Thunder",
+          "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08"
+        }
+      ],
+      "race": [
+        2,
+        2,
+        4
+      ],
+      "pos": 2,
+      "owners": []
+    },
+    {
       "team": "Brisbane Heat",
       "p": 3,
       "w": 2,
@@ -305,7 +344,7 @@
         2,
         4
       ],
-      "pos": 2,
+      "pos": 3,
       "owners": [
         "ABIGAIL"
       ]
@@ -341,38 +380,10 @@
         2,
         2
       ],
-      "pos": 3,
+      "pos": 4,
       "owners": [
         "CORA"
       ]
-    },
-    {
-      "team": "Adelaide Strikers",
-      "p": 2,
-      "w": 1,
-      "l": 1,
-      "t": 0,
-      "nr": 0,
-      "pts": 2,
-      "nrr": 0.24661016949152526,
-      "form": [
-        {
-          "code": "W",
-          "opp": "Sydney Thunder",
-          "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515"
-        },
-        {
-          "code": "L",
-          "opp": "Melbourne Stars",
-          "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c"
-        }
-      ],
-      "race": [
-        2,
-        2
-      ],
-      "pos": 4,
-      "owners": []
     },
     {
       "team": "Melbourne Renegades",
@@ -434,13 +445,13 @@
     },
     {
       "team": "Sydney Thunder",
-      "p": 2,
+      "p": 3,
       "w": 1,
-      "l": 1,
+      "l": 2,
       "t": 0,
       "nr": 0,
       "pts": 2,
-      "nrr": -0.48648648648648596,
+      "nrr": -0.7410141206675238,
       "form": [
         {
           "code": "L",
@@ -451,10 +462,16 @@
           "code": "W",
           "opp": "Sydney Sixers",
           "id": "e6d01541-d989-4774-8bcd-7fd46eded483"
+        },
+        {
+          "code": "L",
+          "opp": "Adelaide Strikers",
+          "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08"
         }
       ],
       "race": [
         0,
+        2,
         2
       ],
       "pos": 7,
@@ -495,17 +512,17 @@
   ],
   "teamStats": {
     "Adelaide Strikers": {
-      "sixes": 11,
+      "sixes": 13,
       "topRuns": {
-        "name": "Matthew Short",
-        "r": 78,
-        "games": 1
+        "name": "Mark Chapman",
+        "r": 93,
+        "games": 2
       },
       "topWickets": {
         "name": "Haris Rauf",
-        "w": 5,
-        "r": 32,
-        "games": 1
+        "w": 6,
+        "r": 66,
+        "games": 2
       },
       "topSixes": {
         "name": "Matthew Short",
@@ -521,7 +538,10 @@
           "value": 18,
           "vs": "Sydney Thunder"
         },
-        "wickets": null
+        "wickets": {
+          "value": 4,
+          "vs": "Sydney Thunder"
+        }
       }
     },
     "Brisbane Heat": {
@@ -682,17 +702,17 @@
       }
     },
     "Sydney Thunder": {
-      "sixes": 7,
+      "sixes": 10,
       "topRuns": {
         "name": "David Warner",
         "r": 76,
-        "games": 1
+        "games": 2
       },
       "topWickets": {
         "name": "Trent Boult",
-        "w": 1,
-        "r": 43,
-        "games": 1
+        "w": 3,
+        "r": 65,
+        "games": 2
       },
       "topSixes": {
         "name": "Cameron Bancroft",
@@ -757,21 +777,6 @@
     }
   },
   "upcoming": [
-    {
-      "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08",
-      "name": "Adelaide Strikers vs Sydney Thunder, 10th Match, Big Bash League 2026-27",
-      "time": 1798013700000,
-      "venue": "Adelaide Oval, Adelaide",
-      "teams": [
-        "Adelaide Strikers",
-        "Sydney Thunder"
-      ],
-      "isFinal": false,
-      "status": "Match starts at Dec 23, 08:15 GMT",
-      "result": null,
-      "innings": [],
-      "familyDerby": false
-    },
     {
       "id": "037e2987-ba66-4727-a989-fe39744ba201",
       "name": "Melbourne Renegades vs Hobart Hurricanes, 11th Match, Big Bash League 2026-27",
@@ -936,9 +941,55 @@
       "result": null,
       "innings": [],
       "familyDerby": false
+    },
+    {
+      "id": "011dfa9f-c03e-430d-8757-6b9ea077ecac",
+      "name": "Sydney Sixers vs Adelaide Strikers, 22nd Match, Big Bash League 2026-27",
+      "time": 1798964100000,
+      "venue": "Manuka Oval, Canberra",
+      "teams": [
+        "Sydney Sixers",
+        "Adelaide Strikers"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Jan 03, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
     }
   ],
   "results": [
+    {
+      "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08",
+      "name": "Adelaide Strikers vs Sydney Thunder, 10th Match, Big Bash League 2026-27",
+      "time": 1798013700000,
+      "venue": "Adelaide Oval, Adelaide",
+      "teams": [
+        "Adelaide Strikers",
+        "Sydney Thunder"
+      ],
+      "isFinal": false,
+      "status": "Adelaide Strikers won by 4 wkts",
+      "result": {
+        "type": "win",
+        "winner": "Adelaide Strikers"
+      },
+      "innings": [
+        {
+          "team": "Sydney Thunder",
+          "r": 133,
+          "w": 9,
+          "overs": "20.0"
+        },
+        {
+          "team": "Adelaide Strikers",
+          "r": 135,
+          "w": 6,
+          "overs": "17.4"
+        }
+      ],
+      "familyDerby": false
+    },
     {
       "id": "66ef04ef-3de0-45ac-b952-ea3adf2a1296",
       "name": "Sydney Sixers vs Melbourne Renegades, 9th Match, Big Bash League 2026-27",
