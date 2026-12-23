@@ -1075,7 +1075,7 @@
       "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08",
       "name": "Adelaide Strikers vs Sydney Thunder, 10th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 23, 08:15 GMT",
+      "status": "Adelaide Strikers won by 4 wkts",
       "venue": "Adelaide Oval, Adelaide",
       "date": "2026-12-23",
       "dateTimeGMT": "2026-12-23T08:15:00",
@@ -1095,11 +1095,11 @@
           "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "d3fc3326-569b-4885-889c-d8441dce3e2d",
