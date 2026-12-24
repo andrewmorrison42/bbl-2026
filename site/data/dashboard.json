@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:43:42.820Z",
+  "generatedAt": "2026-12-24T17:50:26.003Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -92,10 +92,10 @@
       "pos": 8,
       "pts": 0,
       "w": 0,
-      "l": 2,
+      "l": 3,
       "nr": 0,
-      "p": 2,
-      "nrr": -1.495,
+      "p": 3,
+      "nrr": -1.5098722415795587,
       "form": [
         {
           "code": "L",
@@ -106,19 +106,24 @@
           "code": "L",
           "opp": "Perth Scorchers",
           "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f"
+        },
+        {
+          "code": "L",
+          "opp": "Melbourne Renegades",
+          "id": "037e2987-ba66-4727-a989-fe39744ba201"
         }
       ],
       "next": {
-        "id": "037e2987-ba66-4727-a989-fe39744ba201",
-        "name": "Melbourne Renegades vs Hobart Hurricanes, 11th Match, Big Bash League 2026-27",
-        "time": 1798100100000,
-        "venue": "Junction Oval, Melbourne",
+        "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
+        "name": "Hobart Hurricanes vs Melbourne Stars, 16th Match, Big Bash League 2026-27",
+        "time": 1798532100000,
+        "venue": "Bellerive Oval, Hobart",
         "teams": [
-          "Melbourne Renegades",
-          "Hobart Hurricanes"
+          "Hobart Hurricanes",
+          "Melbourne Stars"
         ],
         "isFinal": false,
-        "status": "Rain stops play - Melbourne Renegades need 123 runs",
+        "status": "Match starts at Dec 29, 08:15 GMT",
         "result": null,
         "innings": []
       }
@@ -126,7 +131,7 @@
     {
       "name": "ABIGAIL",
       "team": "Brisbane Heat",
-      "pos": 3,
+      "pos": 4,
       "pts": 4,
       "w": 2,
       "l": 1,
@@ -210,7 +215,7 @@
     {
       "name": "CORA",
       "team": "Sydney Sixers",
-      "pos": 4,
+      "pos": 5,
       "pts": 2,
       "w": 1,
       "l": 2,
@@ -280,6 +285,40 @@
       "owners": []
     },
     {
+      "team": "Melbourne Renegades",
+      "p": 3,
+      "w": 2,
+      "l": 1,
+      "t": 0,
+      "nr": 0,
+      "pts": 4,
+      "nrr": 0.5895492620662157,
+      "form": [
+        {
+          "code": "L",
+          "opp": "Perth Scorchers",
+          "id": "37d90eef-5efa-4be7-9022-a3c6b1dc3de6"
+        },
+        {
+          "code": "W",
+          "opp": "Sydney Sixers",
+          "id": "66ef04ef-3de0-45ac-b952-ea3adf2a1296"
+        },
+        {
+          "code": "W",
+          "opp": "Hobart Hurricanes",
+          "id": "037e2987-ba66-4727-a989-fe39744ba201"
+        }
+      ],
+      "race": [
+        0,
+        2,
+        4
+      ],
+      "pos": 2,
+      "owners": []
+    },
+    {
       "team": "Adelaide Strikers",
       "p": 3,
       "w": 2,
@@ -310,7 +349,7 @@
         2,
         4
       ],
-      "pos": 2,
+      "pos": 3,
       "owners": []
     },
     {
@@ -344,7 +383,7 @@
         2,
         4
       ],
-      "pos": 3,
+      "pos": 4,
       "owners": [
         "ABIGAIL"
       ]
@@ -380,38 +419,10 @@
         2,
         2
       ],
-      "pos": 4,
+      "pos": 5,
       "owners": [
         "CORA"
       ]
-    },
-    {
-      "team": "Melbourne Renegades",
-      "p": 2,
-      "w": 1,
-      "l": 1,
-      "t": 0,
-      "nr": 0,
-      "pts": 2,
-      "nrr": -0.011666666666666714,
-      "form": [
-        {
-          "code": "L",
-          "opp": "Perth Scorchers",
-          "id": "37d90eef-5efa-4be7-9022-a3c6b1dc3de6"
-        },
-        {
-          "code": "W",
-          "opp": "Sydney Sixers",
-          "id": "66ef04ef-3de0-45ac-b952-ea3adf2a1296"
-        }
-      ],
-      "race": [
-        0,
-        2
-      ],
-      "pos": 5,
-      "owners": []
     },
     {
       "team": "Melbourne Stars",
@@ -481,13 +492,13 @@
     },
     {
       "team": "Hobart Hurricanes",
-      "p": 2,
+      "p": 3,
       "w": 0,
-      "l": 2,
+      "l": 3,
       "t": 0,
       "nr": 0,
       "pts": 0,
-      "nrr": -1.495,
+      "nrr": -1.5098722415795587,
       "form": [
         {
           "code": "L",
@@ -498,9 +509,15 @@
           "code": "L",
           "opp": "Perth Scorchers",
           "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f"
+        },
+        {
+          "code": "L",
+          "opp": "Melbourne Renegades",
+          "id": "037e2987-ba66-4727-a989-fe39744ba201"
         }
       ],
       "race": [
+        0,
         0,
         0
       ],
@@ -575,16 +592,21 @@
       }
     },
     "Hobart Hurricanes": {
-      "sixes": 6,
+      "sixes": 13,
       "topRuns": {
         "name": "Shai Hope",
-        "r": 35,
+        "r": 109,
+        "games": 2
+      },
+      "topWickets": {
+        "name": "Adam Zampa",
+        "w": 2,
+        "r": 20,
         "games": 1
       },
-      "topWickets": null,
       "topSixes": {
         "name": "Shai Hope",
-        "sixes": 3
+        "sixes": 9
       },
       "highest": {
         "r": 157,
@@ -594,21 +616,21 @@
       "biggestWin": null
     },
     "Melbourne Renegades": {
-      "sixes": 20,
+      "sixes": 25,
       "topRuns": {
         "name": "Jake Fraser-McGurk",
-        "r": 144,
-        "games": 2
+        "r": 179,
+        "games": 3
       },
       "topWickets": {
         "name": "Thomas Stewart Rogers",
-        "w": 2,
-        "r": 26,
-        "games": 1
+        "w": 5,
+        "r": 53,
+        "games": 2
       },
       "topSixes": {
         "name": "Jake Fraser-McGurk",
-        "sixes": 11
+        "sixes": 15
       },
       "highest": {
         "r": 228,
@@ -620,7 +642,10 @@
           "value": 25,
           "vs": "Sydney Sixers"
         },
-        "wickets": null
+        "wickets": {
+          "value": 6,
+          "vs": "Hobart Hurricanes"
+        }
       }
     },
     "Melbourne Stars": {
@@ -777,21 +802,6 @@
     }
   },
   "upcoming": [
-    {
-      "id": "037e2987-ba66-4727-a989-fe39744ba201",
-      "name": "Melbourne Renegades vs Hobart Hurricanes, 11th Match, Big Bash League 2026-27",
-      "time": 1798100100000,
-      "venue": "Junction Oval, Melbourne",
-      "teams": [
-        "Melbourne Renegades",
-        "Hobart Hurricanes"
-      ],
-      "isFinal": false,
-      "status": "Rain stops play - Melbourne Renegades need 123 runs",
-      "result": null,
-      "innings": [],
-      "familyDerby": false
-    },
     {
       "id": "367da571-b359-46b1-a429-a22d10786eb4",
       "name": "Sydney Sixers vs Brisbane Heat, 12th Match, Big Bash League 2026-27",
@@ -956,9 +966,55 @@
       "result": null,
       "innings": [],
       "familyDerby": false
+    },
+    {
+      "id": "2f261ff6-2aba-4591-b572-a1def987980d",
+      "name": "Melbourne Stars vs Melbourne Renegades, 23rd Match, Big Bash League 2026-27",
+      "time": 1799046300000,
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "teams": [
+        "Melbourne Stars",
+        "Melbourne Renegades"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Jan 04, 07:05 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
     }
   ],
   "results": [
+    {
+      "id": "037e2987-ba66-4727-a989-fe39744ba201",
+      "name": "Melbourne Renegades vs Hobart Hurricanes, 11th Match, Big Bash League 2026-27",
+      "time": 1798100100000,
+      "venue": "Junction Oval, Melbourne",
+      "teams": [
+        "Melbourne Renegades",
+        "Hobart Hurricanes"
+      ],
+      "isFinal": false,
+      "status": "Melbourne Renegades won by 6 wkts (2nd Innings reduced to 16 overs due to rain, DLS Target 131)",
+      "result": {
+        "type": "win",
+        "winner": "Melbourne Renegades"
+      },
+      "innings": [
+        {
+          "team": "Hobart Hurricanes",
+          "r": 153,
+          "w": 8,
+          "overs": "20.0"
+        },
+        {
+          "team": "Melbourne Renegades",
+          "r": 134,
+          "w": 4,
+          "overs": "14.3"
+        }
+      ],
+      "familyDerby": false
+    },
     {
       "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08",
       "name": "Adelaide Strikers vs Sydney Thunder, 10th Match, Big Bash League 2026-27",
@@ -1237,37 +1293,6 @@
         }
       ],
       "familyDerby": true
-    },
-    {
-      "id": "37d90eef-5efa-4be7-9022-a3c6b1dc3de6",
-      "name": "Melbourne Renegades vs Perth Scorchers, 1st Match, Big Bash League 2026-27",
-      "time": 1797062400000,
-      "venue": "MA Chidambaram Stadium, Chennai",
-      "teams": [
-        "Melbourne Renegades",
-        "Perth Scorchers"
-      ],
-      "isFinal": false,
-      "status": "Perth Scorchers won by 4 wkts",
-      "result": {
-        "type": "win",
-        "winner": "Perth Scorchers"
-      },
-      "innings": [
-        {
-          "team": "Melbourne Renegades",
-          "r": 163,
-          "w": 6,
-          "overs": "20.0"
-        },
-        {
-          "team": "Perth Scorchers",
-          "r": 164,
-          "w": 6,
-          "overs": "17.3"
-        }
-      ],
-      "familyDerby": false
     }
   ]
 }

@@ -1,0 +1,653 @@
+{
+  "id": "037e2987-ba66-4727-a989-fe39744ba201",
+  "name": "Melbourne Renegades vs Hobart Hurricanes, 11th Match, Big Bash League 2026-27",
+  "matchType": "t20",
+  "status": "Melbourne Renegades won by 6 wkts (2nd Innings reduced to 16 overs due to rain, DLS Target 131)",
+  "venue": "Junction Oval, Melbourne",
+  "date": "2026-12-24",
+  "dateTimeGMT": "2026-12-24T08:15:00",
+  "teams": [
+    "Melbourne Renegades",
+    "Hobart Hurricanes"
+  ],
+  "teamInfo": [
+    {
+      "name": "Hobart Hurricanes",
+      "shortname": "HBH",
+      "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+    },
+    {
+      "name": "Melbourne Renegades",
+      "shortname": "MLR",
+      "img": "https://g.cricapi.com/iapi/221-637940203193119640.webp?w=48"
+    }
+  ],
+  "score": [
+    {
+      "r": 153,
+      "w": 8,
+      "o": 20,
+      "inning": "Hobart Hurricanes Inning 1"
+    },
+    {
+      "r": 134,
+      "w": 4,
+      "o": 14.3,
+      "inning": "Melbourne Renegades Inning 1"
+    }
+  ],
+  "tossWinner": "melbourne renegades",
+  "tossChoice": "bowl",
+  "matchWinner": "Melbourne Renegades",
+  "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2",
+  "scorecard": [
+    {
+      "batting": [
+        {
+          "batsman": {
+            "id": "e5790c27-c428-4de8-82f7-d69a5452923e",
+            "name": "Shai Hope",
+            "cricbuzz_id": "10384"
+          },
+          "dismissal": "catch",
+          "bowler": {
+            "id": "adb93baf-0615-447a-a80b-0ee921c08bf3",
+            "name": "Will Sutherland",
+            "cricbuzz_id": "12229"
+          },
+          "catcher": {
+            "id": "806a4432-1726-4e08-8496-443a1236118d",
+            "name": "Harry Dixon",
+            "cricbuzz_id": "52918"
+          },
+          "dismissal-text": "c Harry Dixon b Sutherland",
+          "r": 74,
+          "b": 45,
+          "4s": 4,
+          "6s": 6,
+          "sr": 164.44
+        },
+        {
+          "batsman": {
+            "id": "adfe8e9b-74b9-45b3-853e-57f1880fff0c",
+            "name": "Will Prestwidge",
+            "cricbuzz_id": "23361"
+          },
+          "dismissal": "catch",
+          "catcher": {
+            "id": "809abdc1-7c11-4adf-8f16-ae95aaf2362d",
+            "name": "Matt Hennig",
+            "cricbuzz_id": "1481312"
+          },
+          "dismissal-text": "c Matt Hennig b Tom Rogers",
+          "r": 3,
+          "b": 4,
+          "4s": 0,
+          "6s": 0,
+          "sr": 75
+        },
+        {
+          "batsman": {
+            "id": "298d86dd-295c-4dbb-b19b-6ab60130fc70",
+            "name": "Beau Webster",
+            "cricbuzz_id": "8646"
+          },
+          "dismissal": "bowled",
+          "bowler": {
+            "id": "809abdc1-7c11-4adf-8f16-ae95aaf2362d",
+            "name": "Matt Hennig",
+            "cricbuzz_id": "1481312"
+          },
+          "dismissal-text": "b Matt Hennig",
+          "r": 25,
+          "b": 16,
+          "4s": 3,
+          "6s": 1,
+          "sr": 156.25
+        },
+        {
+          "batsman": {
+            "id": "e01a4f78-50a6-48cf-bf0c-5e216bcbed98",
+            "name": "Ben McDermott",
+            "cricbuzz_id": "9453"
+          },
+          "dismissal": "catch",
+          "bowler": {
+            "id": "809abdc1-7c11-4adf-8f16-ae95aaf2362d",
+            "name": "Matt Hennig",
+            "cricbuzz_id": "1481312"
+          },
+          "catcher": {
+            "id": "715107b5-0412-452b-aa0b-04394f7b1327",
+            "name": "Jonny Bairstow",
+            "cricbuzz_id": "6507"
+          },
+          "dismissal-text": "c Bairstow b Matt Hennig",
+          "r": 6,
+          "b": 10,
+          "4s": 0,
+          "6s": 0,
+          "sr": 60
+        },
+        {
+          "batsman": {
+            "id": "69718248-2a3a-45d4-9a2a-6f4dfc6942a5",
+            "name": "Tim David",
+            "cricbuzz_id": "13169"
+          },
+          "dismissal": "cb",
+          "bowler": {
+            "id": "809abdc1-7c11-4adf-8f16-ae95aaf2362d",
+            "name": "Matt Hennig",
+            "cricbuzz_id": "1481312"
+          },
+          "dismissal-text": "c and b Matt Hennig",
+          "r": 0,
+          "b": 1,
+          "4s": 0,
+          "6s": 0,
+          "sr": 0
+        },
+        {
+          "batsman": {
+            "id": "c1b7eb42-de73-43af-b8dd-ce433bfcc7c5",
+            "name": "Nikhil Chaudhary",
+            "cricbuzz_id": "12338"
+          },
+          "dismissal": "lbw",
+          "dismissal-text": "lbw b Tom Rogers",
+          "r": 14,
+          "b": 15,
+          "4s": 2,
+          "6s": 0,
+          "sr": 93.33
+        },
+        {
+          "batsman": {
+            "id": "12d5fb7e-90a6-4398-b64e-60df2d3e58ce",
+            "name": "Nick Hobson",
+            "cricbuzz_id": "11049"
+          },
+          "dismissal": "bowled",
+          "bowler": {
+            "id": "4a0a483d-de7f-4313-b2ed-8eceb3d8bb45",
+            "name": "Mustafizur Rahman",
+            "cricbuzz_id": "9863"
+          },
+          "dismissal-text": "b Mustafizur Rahman",
+          "r": 7,
+          "b": 9,
+          "4s": 0,
+          "6s": 0,
+          "sr": 77.78
+        },
+        {
+          "batsman": {
+            "id": "98b5f78b-3f93-43e7-bf1c-e8f3ec232fd6",
+            "name": "Rishad Hossain",
+            "cricbuzz_id": "13794"
+          },
+          "dismissal": "catch",
+          "catcher": {
+            "id": "715107b5-0412-452b-aa0b-04394f7b1327",
+            "name": "Jonny Bairstow",
+            "cricbuzz_id": "6507"
+          },
+          "dismissal-text": "c Bairstow b Tom Rogers",
+          "r": 9,
+          "b": 11,
+          "4s": 0,
+          "6s": 0,
+          "sr": 81.82
+        },
+        {
+          "batsman": {
+            "id": "1971093d-b87b-43db-8b1d-b2dcc8e68617",
+            "name": "Adam Zampa",
+            "cricbuzz_id": "8642"
+          },
+          "dismissal-text": "not out",
+          "r": 4,
+          "b": 6,
+          "4s": 0,
+          "6s": 0,
+          "sr": 66.67
+        },
+        {
+          "batsman": {
+            "id": "1911b464-4ec1-4527-a1c7-a1e3f10a2a33",
+            "name": "Billy Stanlake",
+            "cricbuzz_id": "9572"
+          },
+          "dismissal-text": "not out",
+          "r": 2,
+          "b": 3,
+          "4s": 0,
+          "6s": 0,
+          "sr": 66.67
+        }
+      ],
+      "bowling": [
+        {
+          "bowler": {
+            "id": "617fe10d-6bff-4af5-951a-2a4ca630daf5",
+            "name": "Ben Manenti",
+            "cricbuzz_id": "14500"
+          },
+          "o": 2,
+          "m": 0,
+          "r": 17,
+          "w": 0,
+          "nb": 0,
+          "wd": 0,
+          "eco": 8.5
+        },
+        {
+          "bowler": {
+            "id": "7ad720f4-1bc4-4c79-8b6b-05a667cbdb71",
+            "name": "Thomas Stewart Rogers",
+            "cricbuzz_id": "13126"
+          },
+          "o": 4,
+          "m": 0,
+          "r": 27,
+          "w": 3,
+          "nb": 0,
+          "wd": 0,
+          "eco": 6.8
+        },
+        {
+          "bowler": {
+            "id": "4a0a483d-de7f-4313-b2ed-8eceb3d8bb45",
+            "name": "Mustafizur Rahman",
+            "cricbuzz_id": "9863"
+          },
+          "o": 4,
+          "m": 0,
+          "r": 32,
+          "w": 1,
+          "nb": 0,
+          "wd": 1,
+          "eco": 8
+        },
+        {
+          "bowler": {
+            "id": "b45b100e-4ef9-4dd1-aeb7-322f9fdc44c8",
+            "name": "Callum Stow",
+            "cricbuzz_id": "1446918"
+          },
+          "o": 1,
+          "m": 0,
+          "r": 14,
+          "w": 0,
+          "nb": 0,
+          "wd": 0,
+          "eco": 14
+        },
+        {
+          "bowler": {
+            "id": "adb93baf-0615-447a-a80b-0ee921c08bf3",
+            "name": "Will Sutherland",
+            "cricbuzz_id": "12229"
+          },
+          "o": 4,
+          "m": 0,
+          "r": 20,
+          "w": 1,
+          "nb": 0,
+          "wd": 2,
+          "eco": 5
+        },
+        {
+          "bowler": {
+            "id": "809abdc1-7c11-4adf-8f16-ae95aaf2362d",
+            "name": "Matt Hennig",
+            "cricbuzz_id": "1481312"
+          },
+          "o": 4,
+          "m": 0,
+          "r": 23,
+          "w": 3,
+          "nb": 0,
+          "wd": 0,
+          "eco": 5.8
+        },
+        {
+          "bowler": {
+            "id": "f059d7fe-16dc-4065-bcfc-51decb09e58d",
+            "name": "Michael Bracewell",
+            "cricbuzz_id": "9551"
+          },
+          "o": 1,
+          "m": 0,
+          "r": 15,
+          "w": 0,
+          "nb": 0,
+          "wd": 1,
+          "eco": 15
+        }
+      ],
+      "catching": [
+        {
+          "catcher": {
+            "id": "806a4432-1726-4e08-8496-443a1236118d",
+            "name": "Harry Dixon",
+            "cricbuzz_id": "52918"
+          },
+          "stumped": 0,
+          "runout": 0,
+          "catch": 1,
+          "cb": 0,
+          "lbw": 0,
+          "bowled": 0
+        },
+        {
+          "catcher": {
+            "id": "809abdc1-7c11-4adf-8f16-ae95aaf2362d",
+            "name": "Matt Hennig",
+            "cricbuzz_id": "1481312"
+          },
+          "stumped": 0,
+          "runout": 0,
+          "catch": 1,
+          "cb": 1,
+          "lbw": 0,
+          "bowled": 1
+        },
+        {
+          "catcher": {
+            "id": "715107b5-0412-452b-aa0b-04394f7b1327",
+            "name": "Jonny Bairstow",
+            "cricbuzz_id": "6507"
+          },
+          "stumped": 0,
+          "runout": 0,
+          "catch": 2,
+          "cb": 0,
+          "lbw": 0,
+          "bowled": 0
+        },
+        {
+          "stumped": 0,
+          "runout": 0,
+          "catch": 0,
+          "cb": 0,
+          "lbw": 1,
+          "bowled": 0
+        },
+        {
+          "stumped": 0,
+          "runout": 0,
+          "catch": 0,
+          "cb": 0,
+          "lbw": 0,
+          "bowled": 1,
+          "catcher": {
+            "id": "4a0a483d-de7f-4313-b2ed-8eceb3d8bb45",
+            "name": "Mustafizur Rahman",
+            "cricbuzz_id": "9863"
+          }
+        }
+      ],
+      "extras": {},
+      "totals": {},
+      "inning": "Hobart Hurricanes Inning 1"
+    },
+    {
+      "batting": [
+        {
+          "batsman": {
+            "id": "b7d8abd6-6630-4ab3-a789-1e4b3787d522",
+            "name": "Josh Brown",
+            "cricbuzz_id": "36307"
+          },
+          "dismissal": "cb",
+          "bowler": {
+            "id": "c1b7eb42-de73-43af-b8dd-ce433bfcc7c5",
+            "name": "Nikhil Chaudhary",
+            "cricbuzz_id": "12338"
+          },
+          "dismissal-text": "c and b Nikhil Chaudhary",
+          "r": 0,
+          "b": 2,
+          "4s": 0,
+          "6s": 0,
+          "sr": 0
+        },
+        {
+          "batsman": {
+            "id": "17d274f9-aacf-4c47-80b4-4f60ffe8dbe9",
+            "name": "Jake Fraser-McGurk",
+            "cricbuzz_id": "14501"
+          },
+          "dismissal": "cb",
+          "bowler": {
+            "id": "298d86dd-295c-4dbb-b19b-6ab60130fc70",
+            "name": "Beau Webster",
+            "cricbuzz_id": "8646"
+          },
+          "dismissal-text": "c and b Beau Webster",
+          "r": 35,
+          "b": 11,
+          "4s": 2,
+          "6s": 4,
+          "sr": 318.18
+        },
+        {
+          "batsman": {
+            "id": "806a4432-1726-4e08-8496-443a1236118d",
+            "name": "Harry Dixon",
+            "cricbuzz_id": "52918"
+          },
+          "dismissal": "catch",
+          "bowler": {
+            "id": "1971093d-b87b-43db-8b1d-b2dcc8e68617",
+            "name": "Adam Zampa",
+            "cricbuzz_id": "8642"
+          },
+          "catcher": {
+            "id": "98b5f78b-3f93-43e7-bf1c-e8f3ec232fd6",
+            "name": "Rishad Hossain",
+            "cricbuzz_id": "13794"
+          },
+          "dismissal-text": "c Rishad Hossain b Adam Zampa",
+          "r": 22,
+          "b": 16,
+          "4s": 2,
+          "6s": 1,
+          "sr": 137.5
+        },
+        {
+          "batsman": {
+            "id": "715107b5-0412-452b-aa0b-04394f7b1327",
+            "name": "Jonny Bairstow",
+            "cricbuzz_id": "6507"
+          },
+          "dismissal-text": "not out",
+          "r": 37,
+          "b": 25,
+          "4s": 4,
+          "6s": 0,
+          "sr": 148
+        },
+        {
+          "batsman": {
+            "id": "f059d7fe-16dc-4065-bcfc-51decb09e58d",
+            "name": "Michael Bracewell",
+            "cricbuzz_id": "9551"
+          },
+          "dismissal": "bowled",
+          "bowler": {
+            "id": "1971093d-b87b-43db-8b1d-b2dcc8e68617",
+            "name": "Adam Zampa",
+            "cricbuzz_id": "8642"
+          },
+          "dismissal-text": "b Adam Zampa",
+          "r": 11,
+          "b": 16,
+          "4s": 1,
+          "6s": 0,
+          "sr": 68.75
+        },
+        {
+          "batsman": {
+            "id": "adb93baf-0615-447a-a80b-0ee921c08bf3",
+            "name": "Will Sutherland",
+            "cricbuzz_id": "12229"
+          },
+          "dismissal-text": "not out",
+          "r": 25,
+          "b": 17,
+          "4s": 3,
+          "6s": 0,
+          "sr": 147.06
+        }
+      ],
+      "bowling": [
+        {
+          "bowler": {
+            "id": "c1b7eb42-de73-43af-b8dd-ce433bfcc7c5",
+            "name": "Nikhil Chaudhary",
+            "cricbuzz_id": "12338"
+          },
+          "o": 2,
+          "m": 0,
+          "r": 19,
+          "w": 1,
+          "nb": 0,
+          "wd": 1,
+          "eco": 9.5
+        },
+        {
+          "bowler": {
+            "id": "1911b464-4ec1-4527-a1c7-a1e3f10a2a33",
+            "name": "Billy Stanlake",
+            "cricbuzz_id": "9572"
+          },
+          "o": 2,
+          "m": 0,
+          "r": 34,
+          "w": 0,
+          "nb": 0,
+          "wd": 0,
+          "eco": 17
+        },
+        {
+          "bowler": {
+            "id": "283a2c2b-d191-4b75-9fb8-354ba4ac814a",
+            "name": "Marcus Bean",
+            "cricbuzz_id": "1449141"
+          },
+          "o": 1.3,
+          "m": 0,
+          "r": 27,
+          "w": 0,
+          "nb": 0,
+          "wd": 0,
+          "eco": 18
+        },
+        {
+          "bowler": {
+            "id": "298d86dd-295c-4dbb-b19b-6ab60130fc70",
+            "name": "Beau Webster",
+            "cricbuzz_id": "8646"
+          },
+          "o": 2,
+          "m": 0,
+          "r": 17,
+          "w": 1,
+          "nb": 0,
+          "wd": 0,
+          "eco": 8.5
+        },
+        {
+          "bowler": {
+            "id": "1971093d-b87b-43db-8b1d-b2dcc8e68617",
+            "name": "Adam Zampa",
+            "cricbuzz_id": "8642"
+          },
+          "o": 4,
+          "m": 0,
+          "r": 20,
+          "w": 2,
+          "nb": 0,
+          "wd": 2,
+          "eco": 5
+        },
+        {
+          "bowler": {
+            "id": "98b5f78b-3f93-43e7-bf1c-e8f3ec232fd6",
+            "name": "Rishad Hossain",
+            "cricbuzz_id": "13794"
+          },
+          "o": 3,
+          "m": 0,
+          "r": 16,
+          "w": 0,
+          "nb": 0,
+          "wd": 0,
+          "eco": 5.3
+        }
+      ],
+      "catching": [
+        {
+          "catcher": {
+            "id": "98b5f78b-3f93-43e7-bf1c-e8f3ec232fd6",
+            "name": "Rishad Hossain",
+            "cricbuzz_id": "13794"
+          },
+          "stumped": 0,
+          "runout": 0,
+          "catch": 1,
+          "cb": 0,
+          "lbw": 0,
+          "bowled": 0
+        },
+        {
+          "stumped": 0,
+          "runout": 0,
+          "catch": 0,
+          "cb": 1,
+          "lbw": 0,
+          "bowled": 0,
+          "catcher": {
+            "id": "c1b7eb42-de73-43af-b8dd-ce433bfcc7c5",
+            "name": "Nikhil Chaudhary",
+            "cricbuzz_id": "12338"
+          }
+        },
+        {
+          "stumped": 0,
+          "runout": 0,
+          "catch": 0,
+          "cb": 1,
+          "lbw": 0,
+          "bowled": 0,
+          "catcher": {
+            "id": "298d86dd-295c-4dbb-b19b-6ab60130fc70",
+            "name": "Beau Webster",
+            "cricbuzz_id": "8646"
+          }
+        },
+        {
+          "stumped": 0,
+          "runout": 0,
+          "catch": 0,
+          "cb": 0,
+          "lbw": 0,
+          "bowled": 1,
+          "catcher": {
+            "id": "1971093d-b87b-43db-8b1d-b2dcc8e68617",
+            "name": "Adam Zampa",
+            "cricbuzz_id": "8642"
+          }
+        }
+      ],
+      "extras": {},
+      "totals": {},
+      "inning": "Melbourne Renegades Inning 1"
+    }
+  ],
+  "matchStarted": true,
+  "matchEnded": true
+}
