@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:53:40.824Z",
+  "generatedAt": "2026-12-24T10:43:42.820Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -118,7 +118,7 @@
           "Hobart Hurricanes"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 24, 08:15 GMT",
+        "status": "Rain stops play - Melbourne Renegades need 123 runs",
         "result": null,
         "innings": []
       }
@@ -787,7 +787,7 @@
         "Hobart Hurricanes"
       ],
       "isFinal": false,
-      "status": "Match starts at Dec 24, 08:15 GMT",
+      "status": "Rain stops play - Melbourne Renegades need 123 runs",
       "result": null,
       "innings": [],
       "familyDerby": false
