@@ -1285,7 +1285,7 @@
       "id": "037e2987-ba66-4727-a989-fe39744ba201",
       "name": "Melbourne Renegades vs Hobart Hurricanes, 11th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Rain stops play - Melbourne Renegades need 123 runs",
+      "status": "Melbourne Renegades won by 6 wkts (2nd Innings reduced to 16 overs due to rain, DLS Target 131)",
       "venue": "Junction Oval, Melbourne",
       "date": "2026-12-24",
       "dateTimeGMT": "2026-12-24T08:15:00",
@@ -1309,7 +1309,7 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     }
   ]
 }
