@@ -195,7 +195,7 @@
       "id": "7938840e-ef01-4724-acbb-271c992160e9",
       "name": "Perth Scorchers vs Melbourne Stars, 13th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 26, 10:15 GMT",
+      "status": "Perth Scorchers opt to bowl",
       "venue": "Perth Stadium, Perth",
       "date": "2026-12-26",
       "dateTimeGMT": "2026-12-26T10:15:00",
@@ -218,7 +218,7 @@
       "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": false,
+      "matchStarted": true,
       "matchEnded": false
     },
     {
@@ -870,7 +870,7 @@
       "id": "367da571-b359-46b1-a429-a22d10786eb4",
       "name": "Sydney Sixers vs Brisbane Heat, 12th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 26, 07:05 GMT",
+      "status": "Brisbane Heat need 42 runs in 16 balls",
       "venue": "Sydney Cricket Ground, Sydney",
       "date": "2026-12-26",
       "dateTimeGMT": "2026-12-26T07:00:00",
@@ -890,10 +890,10 @@
           "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": false,
+      "matchStarted": true,
       "matchEnded": false
     },
     {

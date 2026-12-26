@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:52:24.913Z",
+  "generatedAt": "2026-12-26T10:23:12.250Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -81,7 +81,7 @@
           "Melbourne Stars"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 26, 10:15 GMT",
+        "status": "Perth Scorchers opt to bowl",
         "result": null,
         "innings": []
       }
@@ -165,7 +165,7 @@
           "Brisbane Heat"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 26, 07:05 GMT",
+        "status": "Brisbane Heat need 42 runs in 16 balls",
         "result": null,
         "innings": []
       }
@@ -249,7 +249,7 @@
           "Brisbane Heat"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 26, 07:05 GMT",
+        "status": "Brisbane Heat need 42 runs in 16 balls",
         "result": null,
         "innings": []
       }
@@ -812,7 +812,7 @@
         "Brisbane Heat"
       ],
       "isFinal": false,
-      "status": "Match starts at Dec 26, 07:05 GMT",
+      "status": "Brisbane Heat need 42 runs in 16 balls",
       "result": null,
       "innings": [],
       "familyDerby": true
@@ -827,7 +827,7 @@
         "Melbourne Stars"
       ],
       "isFinal": false,
-      "status": "Match starts at Dec 26, 10:15 GMT",
+      "status": "Perth Scorchers opt to bowl",
       "result": null,
       "innings": [],
       "familyDerby": false
