@@ -57,7 +57,9 @@ function renderFamily() {
   }
   const best = Math.min(...D.family.map((f) => f.pos));
   const anyPlayed = D.family.some((f) => f.p > 0);
-  $('family').innerHTML = D.family
+  // Cards run in ladder order; copy so the other sections keep config order.
+  $('family').innerHTML = [...D.family]
+    .sort((a, b) => a.pos - b.pos)
     .map((f) => {
       const next = f.next ? `Next: v ${esc(f.next.teams.find((t) => t !== f.team))}, ${esc(when(f.next.time))}` : D.upcoming.length || D.results.length ? 'No more games scheduled' : 'Fixtures not loaded yet';
       return `<article class="card fam" style="--team:${team(f.team).colour}">
