@@ -1225,7 +1225,7 @@
       "id": "80718e75-246e-4bc0-a974-f7f27564031d",
       "name": "Sydney Thunder vs Melbourne Renegades, 14th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 27, 08:15 GMT",
+      "status": "Sydney Thunder won by 35 runs",
       "venue": "Sydney Showground Stadium, Sydney",
       "date": "2026-12-27",
       "dateTimeGMT": "2026-12-27T08:15:00",
@@ -1245,11 +1245,11 @@
           "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515",
