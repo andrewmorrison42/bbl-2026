@@ -135,7 +135,7 @@
       "id": "2d49471a-aa74-4ab0-b901-11c80f044013",
       "name": "Brisbane Heat vs Adelaide Strikers, 15th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Innings Break",
+      "status": "Brisbane Heat won by 3 runs",
       "venue": "The Gabba, Brisbane",
       "date": "2026-12-28",
       "dateTimeGMT": "2026-12-28T08:15:00",
@@ -155,11 +155,11 @@
           "img": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "880a7f9c-6325-41c3-ad82-24244526a560",
