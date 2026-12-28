@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:28:39.543Z",
+  "generatedAt": "2026-12-28T09:59:47.251Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -175,7 +175,7 @@
           "Adelaide Strikers"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 28, 08:15 GMT",
+        "status": "Innings Break",
         "result": null,
         "innings": []
       }
@@ -883,7 +883,7 @@
         "Adelaide Strikers"
       ],
       "isFinal": false,
-      "status": "Match starts at Dec 28, 08:15 GMT",
+      "status": "Innings Break",
       "result": null,
       "innings": [],
       "familyDerby": false

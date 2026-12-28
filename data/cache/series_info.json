@@ -135,7 +135,7 @@
       "id": "2d49471a-aa74-4ab0-b901-11c80f044013",
       "name": "Brisbane Heat vs Adelaide Strikers, 15th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 28, 08:15 GMT",
+      "status": "Innings Break",
       "venue": "The Gabba, Brisbane",
       "date": "2026-12-28",
       "dateTimeGMT": "2026-12-28T08:15:00",
@@ -158,7 +158,7 @@
       "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": false,
+      "matchStarted": true,
       "matchEnded": false
     },
     {
@@ -695,7 +695,7 @@
       "id": "51b22a3e-f7c4-4002-8d8e-8b22dddb2a73",
       "name": "Sydney Sixers vs Perth Scorchers, 30th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Jan 10, 02:45 GMT",
+      "status": "Match starts at Jan 10, 03:10 GMT",
       "venue": "Sydney Cricket Ground, Sydney",
       "date": "2027-01-10",
       "dateTimeGMT": "2027-01-10T02:45:00",
