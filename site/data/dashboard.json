@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:56:13.689Z",
+  "generatedAt": "2026-12-29T12:52:19.727Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -52,13 +52,13 @@
     {
       "name": "GRETA",
       "team": "Melbourne Stars",
-      "pos": 5,
-      "pts": 4,
-      "w": 2,
+      "pos": 1,
+      "pts": 6,
+      "w": 3,
       "l": 1,
       "nr": 0,
-      "p": 3,
-      "nrr": 0.3518077331702125,
+      "p": 4,
+      "nrr": 1.047347297127808,
       "form": [
         {
           "code": "W",
@@ -74,19 +74,24 @@
           "code": "W",
           "opp": "Perth Scorchers",
           "id": "7938840e-ef01-4724-acbb-271c992160e9"
+        },
+        {
+          "code": "W",
+          "opp": "Hobart Hurricanes",
+          "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b"
         }
       ],
       "next": {
-        "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-        "name": "Hobart Hurricanes vs Melbourne Stars, 16th Match, Big Bash League 2026-27",
-        "time": 1798532100000,
-        "venue": "Bellerive Oval, Hobart",
+        "id": "880a7f9c-6325-41c3-ad82-24244526a560",
+        "name": "Adelaide Strikers vs Melbourne Stars, 18th Match, Big Bash League 2026-27",
+        "time": 1798704900000,
+        "venue": "Adelaide Oval, Adelaide",
         "teams": [
-          "Hobart Hurricanes",
+          "Adelaide Strikers",
           "Melbourne Stars"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 29, 08:15 GMT",
+        "status": "Match starts at Dec 31, 08:15 GMT",
         "result": null,
         "innings": []
       }
@@ -97,10 +102,10 @@
       "pos": 8,
       "pts": 0,
       "w": 0,
-      "l": 3,
+      "l": 4,
       "nr": 0,
-      "p": 3,
-      "nrr": -1.5098722415795587,
+      "p": 4,
+      "nrr": -1.9682432432432435,
       "form": [
         {
           "code": "L",
@@ -116,19 +121,24 @@
           "code": "L",
           "opp": "Melbourne Renegades",
           "id": "037e2987-ba66-4727-a989-fe39744ba201"
+        },
+        {
+          "code": "L",
+          "opp": "Melbourne Stars",
+          "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b"
         }
       ],
       "next": {
-        "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-        "name": "Hobart Hurricanes vs Melbourne Stars, 16th Match, Big Bash League 2026-27",
-        "time": 1798532100000,
-        "venue": "Bellerive Oval, Hobart",
+        "id": "3372d83a-023e-4723-8b46-6978778cbe5d",
+        "name": "Brisbane Heat vs Hobart Hurricanes, 20th Match, Big Bash League 2026-27",
+        "time": 1798791300000,
+        "venue": "The Gabba, Brisbane",
         "teams": [
-          "Hobart Hurricanes",
-          "Melbourne Stars"
+          "Brisbane Heat",
+          "Hobart Hurricanes"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 29, 08:15 GMT",
+        "status": "Match starts at Jan 01, 08:15 GMT",
         "result": null,
         "innings": []
       }
@@ -136,7 +146,7 @@
     {
       "name": "ABIGAIL",
       "team": "Brisbane Heat",
-      "pos": 1,
+      "pos": 2,
       "pts": 6,
       "w": 3,
       "l": 2,
@@ -235,7 +245,7 @@
     {
       "name": "CORA",
       "team": "Sydney Sixers",
-      "pos": 2,
+      "pos": 3,
       "pts": 4,
       "w": 2,
       "l": 2,
@@ -282,6 +292,48 @@
   ],
   "ladder": [
     {
+      "team": "Melbourne Stars",
+      "p": 4,
+      "w": 3,
+      "l": 1,
+      "t": 0,
+      "nr": 0,
+      "pts": 6,
+      "nrr": 1.047347297127808,
+      "form": [
+        {
+          "code": "W",
+          "opp": "Adelaide Strikers",
+          "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c"
+        },
+        {
+          "code": "L",
+          "opp": "Brisbane Heat",
+          "id": "900e2e65-ac60-4d50-bbbb-719af33f1e9b"
+        },
+        {
+          "code": "W",
+          "opp": "Perth Scorchers",
+          "id": "7938840e-ef01-4724-acbb-271c992160e9"
+        },
+        {
+          "code": "W",
+          "opp": "Hobart Hurricanes",
+          "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b"
+        }
+      ],
+      "race": [
+        2,
+        2,
+        4,
+        6
+      ],
+      "pos": 1,
+      "owners": [
+        "GRETA"
+      ]
+    },
+    {
       "team": "Brisbane Heat",
       "p": 5,
       "w": 3,
@@ -324,7 +376,7 @@
         4,
         6
       ],
-      "pos": 1,
+      "pos": 2,
       "owners": [
         "ABIGAIL"
       ]
@@ -366,7 +418,7 @@
         2,
         4
       ],
-      "pos": 2,
+      "pos": 3,
       "owners": [
         "CORA"
       ]
@@ -402,7 +454,7 @@
         4,
         4
       ],
-      "pos": 3,
+      "pos": 4,
       "owners": []
     },
     {
@@ -442,44 +494,8 @@
         4,
         4
       ],
-      "pos": 4,
-      "owners": []
-    },
-    {
-      "team": "Melbourne Stars",
-      "p": 3,
-      "w": 2,
-      "l": 1,
-      "t": 0,
-      "nr": 0,
-      "pts": 4,
-      "nrr": 0.3518077331702125,
-      "form": [
-        {
-          "code": "W",
-          "opp": "Adelaide Strikers",
-          "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c"
-        },
-        {
-          "code": "L",
-          "opp": "Brisbane Heat",
-          "id": "900e2e65-ac60-4d50-bbbb-719af33f1e9b"
-        },
-        {
-          "code": "W",
-          "opp": "Perth Scorchers",
-          "id": "7938840e-ef01-4724-acbb-271c992160e9"
-        }
-      ],
-      "race": [
-        2,
-        2,
-        4
-      ],
       "pos": 5,
-      "owners": [
-        "GRETA"
-      ]
+      "owners": []
     },
     {
       "team": "Melbourne Renegades",
@@ -565,13 +581,13 @@
     },
     {
       "team": "Hobart Hurricanes",
-      "p": 3,
+      "p": 4,
       "w": 0,
-      "l": 3,
+      "l": 4,
       "t": 0,
       "nr": 0,
       "pts": 0,
-      "nrr": -1.5098722415795587,
+      "nrr": -1.9682432432432435,
       "form": [
         {
           "code": "L",
@@ -587,9 +603,15 @@
           "code": "L",
           "opp": "Melbourne Renegades",
           "id": "037e2987-ba66-4727-a989-fe39744ba201"
+        },
+        {
+          "code": "L",
+          "opp": "Melbourne Stars",
+          "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b"
         }
       ],
       "race": [
+        0,
         0,
         0,
         0
@@ -677,8 +699,8 @@
       "topWickets": {
         "name": "Adam Zampa",
         "w": 2,
-        "r": 20,
-        "games": 1
+        "r": 37,
+        "games": 2
       },
       "topSixes": {
         "name": "Shai Hope",
@@ -725,11 +747,11 @@
       }
     },
     "Melbourne Stars": {
-      "sixes": 7,
+      "sixes": 10,
       "topRuns": {
-        "name": "Finn Allen",
-        "r": 52,
-        "games": 1
+        "name": "Thomas Fraser Rogers",
+        "r": 92,
+        "games": 2
       },
       "topWickets": {
         "name": "Glenn Maxwell",
@@ -739,17 +761,17 @@
       },
       "topSixes": {
         "name": "Thomas Fraser Rogers",
-        "sixes": 3
+        "sixes": 5
       },
       "highest": {
-        "r": 179,
-        "w": 9,
-        "vs": "Perth Scorchers"
+        "r": 204,
+        "w": 4,
+        "vs": "Hobart Hurricanes"
       },
       "biggestWin": {
         "runs": {
-          "value": 31,
-          "vs": "Perth Scorchers"
+          "value": 62,
+          "vs": "Hobart Hurricanes"
         },
         "wickets": {
           "value": 5,
@@ -861,9 +883,9 @@
       "vs": "Perth Scorchers"
     },
     "biggestWinRuns": {
-      "value": 56,
-      "team": "Sydney Sixers",
-      "vs": "Brisbane Heat"
+      "value": 62,
+      "team": "Melbourne Stars",
+      "vs": "Hobart Hurricanes"
     },
     "biggestWinWickets": {
       "value": 6,
@@ -893,21 +915,6 @@
     }
   },
   "upcoming": [
-    {
-      "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
-      "name": "Hobart Hurricanes vs Melbourne Stars, 16th Match, Big Bash League 2026-27",
-      "time": 1798532100000,
-      "venue": "Bellerive Oval, Hobart",
-      "teams": [
-        "Hobart Hurricanes",
-        "Melbourne Stars"
-      ],
-      "isFinal": false,
-      "status": "Match starts at Dec 29, 08:15 GMT",
-      "result": null,
-      "innings": [],
-      "familyDerby": true
-    },
     {
       "id": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
       "name": "Perth Scorchers vs Sydney Thunder, 17th Match, Big Bash League 2026-27",
@@ -1072,9 +1079,55 @@
       "result": null,
       "innings": [],
       "familyDerby": true
+    },
+    {
+      "id": "ffbf8014-2720-494d-9f81-cde717ce33ea",
+      "name": "Brisbane Heat vs Perth Scorchers, 28th Match, Big Bash League 2026-27",
+      "time": 1799396100000,
+      "venue": "The Gabba, Brisbane",
+      "teams": [
+        "Brisbane Heat",
+        "Perth Scorchers"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Jan 08, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
     }
   ],
   "results": [
+    {
+      "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
+      "name": "Hobart Hurricanes vs Melbourne Stars, 16th Match, Big Bash League 2026-27",
+      "time": 1798532100000,
+      "venue": "Bellerive Oval, Hobart",
+      "teams": [
+        "Hobart Hurricanes",
+        "Melbourne Stars"
+      ],
+      "isFinal": false,
+      "status": "Melbourne Stars won by 62 runs",
+      "result": {
+        "type": "win",
+        "winner": "Melbourne Stars"
+      },
+      "innings": [
+        {
+          "team": "Melbourne Stars",
+          "r": 204,
+          "w": 4,
+          "overs": "20.0"
+        },
+        {
+          "team": "Hobart Hurricanes",
+          "r": 142,
+          "w": 10,
+          "overs": "18.2"
+        }
+      ],
+      "familyDerby": true
+    },
     {
       "id": "2d49471a-aa74-4ab0-b901-11c80f044013",
       "name": "Brisbane Heat vs Adelaide Strikers, 15th Match, Big Bash League 2026-27",
@@ -1353,37 +1406,6 @@
         }
       ],
       "familyDerby": false
-    },
-    {
-      "id": "e6d01541-d989-4774-8bcd-7fd46eded483",
-      "name": "Sydney Thunder vs Sydney Sixers, 6th Match, Big Bash League 2026-27",
-      "time": 1797668100000,
-      "venue": "Sydney Showground Stadium, Sydney",
-      "teams": [
-        "Sydney Thunder",
-        "Sydney Sixers"
-      ],
-      "isFinal": false,
-      "status": "Sydney Thunder won by 5 runs (DLS method), 17 Overs game due to rain, target 169",
-      "result": {
-        "type": "win",
-        "winner": "Sydney Thunder"
-      },
-      "innings": [
-        {
-          "team": "Sydney Thunder",
-          "r": 163,
-          "w": 6,
-          "overs": "17.0"
-        },
-        {
-          "team": "Sydney Sixers",
-          "r": 163,
-          "w": 7,
-          "overs": "17.0"
-        }
-      ],
-      "familyDerby": true
     }
   ]
 }

@@ -1,0 +1,205 @@
+{
+  "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
+  "name": "Hobart Hurricanes vs Melbourne Stars, 16th Match, Big Bash League 2026-27",
+  "matchType": "t20",
+  "status": "Melbourne Stars won by 62 runs",
+  "venue": "Bellerive Oval, Hobart",
+  "date": "2026-12-29",
+  "dateTimeGMT": "2026-12-29T08:15:00",
+  "teams": [
+    "Hobart Hurricanes",
+    "Melbourne Stars"
+  ],
+  "teamInfo": [
+    {
+      "name": "Hobart Hurricanes",
+      "shortname": "HBH",
+      "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+    },
+    {
+      "name": "Melbourne Stars",
+      "shortname": "MLS",
+      "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+    }
+  ],
+  "score": [
+    {
+      "r": 204,
+      "w": 4,
+      "o": 20,
+      "inning": "Melbourne Stars Inning 1"
+    },
+    {
+      "r": 142,
+      "w": 10,
+      "o": 18.2,
+      "inning": "Hobart Hurricanes Inning 1"
+    }
+  ],
+  "tossWinner": "hobart hurricanes",
+  "tossChoice": "bowl",
+  "matchWinner": "Melbourne Stars",
+  "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2",
+  "scorecard": [
+    {
+      "batting": [
+        {
+          "batsman": {
+            "id": "f705612a-f26c-4a69-aa75-b6d94049fb06",
+            "name": "Thomas Fraser Rogers",
+            "cricbuzz_id": "23186"
+          },
+          "dismissal-text": "batting",
+          "r": 48,
+          "b": 35,
+          "4s": 4,
+          "6s": 2,
+          "sr": 137.14
+        },
+        {
+          "batsman": {
+            "id": "08924d57-b4d3-4ed0-903d-087a8384be12",
+            "name": "Finn Allen",
+            "cricbuzz_id": "11172"
+          },
+          "dismissal": "catch",
+          "bowler": {
+            "id": "1911b464-4ec1-4527-a1c7-a1e3f10a2a33",
+            "name": "Billy Stanlake",
+            "cricbuzz_id": "9572"
+          },
+          "catcher": {
+            "id": "e5790c27-c428-4de8-82f7-d69a5452923e",
+            "name": "Shai Hope",
+            "cricbuzz_id": "10384"
+          },
+          "dismissal-text": "c Shai Hope b Billy Stanlake",
+          "r": 9,
+          "b": 6,
+          "4s": 2,
+          "6s": 0,
+          "sr": 150
+        },
+        {
+          "batsman": {
+            "id": "dfb8b429-034d-4282-95e9-1b826f41cfb5",
+            "name": "Macalister Wright",
+            "cricbuzz_id": "13125"
+          },
+          "dismissal-text": "batting",
+          "r": 47,
+          "b": 31,
+          "4s": 5,
+          "6s": 1,
+          "sr": 151.61
+        }
+      ],
+      "bowling": [
+        {
+          "bowler": {
+            "id": "c1b7eb42-de73-43af-b8dd-ce433bfcc7c5",
+            "name": "Nikhil Chaudhary",
+            "cricbuzz_id": "12338"
+          },
+          "o": 1,
+          "m": 0,
+          "r": 11,
+          "w": 0,
+          "nb": 0,
+          "wd": 0,
+          "eco": 11
+        },
+        {
+          "bowler": {
+            "id": "298d86dd-295c-4dbb-b19b-6ab60130fc70",
+            "name": "Beau Webster",
+            "cricbuzz_id": "8646"
+          },
+          "o": 2,
+          "m": 0,
+          "r": 27,
+          "w": 0,
+          "nb": 0,
+          "wd": 1,
+          "eco": 13.5
+        },
+        {
+          "bowler": {
+            "id": "1911b464-4ec1-4527-a1c7-a1e3f10a2a33",
+            "name": "Billy Stanlake",
+            "cricbuzz_id": "9572"
+          },
+          "o": 2,
+          "m": 0,
+          "r": 4,
+          "w": 1,
+          "nb": 0,
+          "wd": 0,
+          "eco": 2
+        },
+        {
+          "bowler": {
+            "id": "6731db45-8132-49c6-8fcb-f59258d15082",
+            "name": "Nathan Ellis",
+            "cricbuzz_id": "15480"
+          },
+          "o": 2,
+          "m": 0,
+          "r": 17,
+          "w": 0,
+          "nb": 0,
+          "wd": 2,
+          "eco": 8.5
+        },
+        {
+          "bowler": {
+            "id": "1971093d-b87b-43db-8b1d-b2dcc8e68617",
+            "name": "Adam Zampa",
+            "cricbuzz_id": "8642"
+          },
+          "o": 2,
+          "m": 0,
+          "r": 17,
+          "w": 0,
+          "nb": 0,
+          "wd": 0,
+          "eco": 8.5
+        },
+        {
+          "bowler": {
+            "id": "98b5f78b-3f93-43e7-bf1c-e8f3ec232fd6",
+            "name": "Rishad Hossain",
+            "cricbuzz_id": "13794"
+          },
+          "o": 3,
+          "m": 0,
+          "r": 33,
+          "w": 0,
+          "nb": 0,
+          "wd": 2,
+          "eco": 11
+        }
+      ],
+      "catching": [
+        {
+          "catcher": {
+            "id": "e5790c27-c428-4de8-82f7-d69a5452923e",
+            "name": "Shai Hope",
+            "cricbuzz_id": "10384"
+          },
+          "stumped": 0,
+          "runout": 0,
+          "catch": 1,
+          "cb": 0,
+          "lbw": 0,
+          "bowled": 0
+        }
+      ],
+      "extras": {},
+      "totals": {},
+      "inning": "Melbourne Stars Inning 1"
+    }
+  ],
+  "matchStarted": true,
+  "matchEnded": true
+}

@@ -580,7 +580,7 @@
       "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
       "name": "Hobart Hurricanes vs Melbourne Stars, 16th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 29, 08:15 GMT",
+      "status": "Melbourne Stars won by 62 runs",
       "venue": "Bellerive Oval, Hobart",
       "date": "2026-12-29",
       "dateTimeGMT": "2026-12-29T08:15:00",
@@ -600,11 +600,11 @@
           "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "6c01aeb6-8b9b-49d9-84a2-7fbde9df2521",
