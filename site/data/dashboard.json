@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:52:19.727Z",
+  "generatedAt": "2026-12-30T17:49:41.166Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -146,7 +146,7 @@
     {
       "name": "ABIGAIL",
       "team": "Brisbane Heat",
-      "pos": 2,
+      "pos": 3,
       "pts": 6,
       "w": 3,
       "l": 2,
@@ -198,13 +198,13 @@
     {
       "name": "THEO",
       "team": "Sydney Thunder",
-      "pos": 7,
-      "pts": 4,
-      "w": 2,
+      "pos": 2,
+      "pts": 6,
+      "w": 3,
       "l": 2,
       "nr": 0,
-      "p": 4,
-      "nrr": -0.07386363636363669,
+      "p": 5,
+      "nrr": 0.8136343836213165,
       "form": [
         {
           "code": "L",
@@ -225,19 +225,24 @@
           "code": "W",
           "opp": "Melbourne Renegades",
           "id": "80718e75-246e-4bc0-a974-f7f27564031d"
+        },
+        {
+          "code": "W",
+          "opp": "Perth Scorchers",
+          "id": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf"
         }
       ],
       "next": {
-        "id": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
-        "name": "Perth Scorchers vs Sydney Thunder, 17th Match, Big Bash League 2026-27",
-        "time": 1798618500000,
-        "venue": "Perth Stadium, Perth",
+        "id": "17657884-8b49-4ea8-8f2e-5753451451ff",
+        "name": "Sydney Thunder vs Perth Scorchers, 21st Match, Big Bash League 2026-27",
+        "time": 1798877700000,
+        "venue": "Sydney Showground Stadium, Sydney",
         "teams": [
-          "Perth Scorchers",
-          "Sydney Thunder"
+          "Sydney Thunder",
+          "Perth Scorchers"
         ],
         "isFinal": false,
-        "status": "Match starts at Dec 30, 08:15 GMT",
+        "status": "Match starts at Jan 02, 08:15 GMT",
         "result": null,
         "innings": []
       }
@@ -245,7 +250,7 @@
     {
       "name": "CORA",
       "team": "Sydney Sixers",
-      "pos": 3,
+      "pos": 4,
       "pts": 4,
       "w": 2,
       "l": 2,
@@ -334,6 +339,54 @@
       ]
     },
     {
+      "team": "Sydney Thunder",
+      "p": 5,
+      "w": 3,
+      "l": 2,
+      "t": 0,
+      "nr": 0,
+      "pts": 6,
+      "nrr": 0.8136343836213165,
+      "form": [
+        {
+          "code": "L",
+          "opp": "Adelaide Strikers",
+          "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515"
+        },
+        {
+          "code": "W",
+          "opp": "Sydney Sixers",
+          "id": "e6d01541-d989-4774-8bcd-7fd46eded483"
+        },
+        {
+          "code": "L",
+          "opp": "Adelaide Strikers",
+          "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08"
+        },
+        {
+          "code": "W",
+          "opp": "Melbourne Renegades",
+          "id": "80718e75-246e-4bc0-a974-f7f27564031d"
+        },
+        {
+          "code": "W",
+          "opp": "Perth Scorchers",
+          "id": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf"
+        }
+      ],
+      "race": [
+        0,
+        2,
+        2,
+        4,
+        6
+      ],
+      "pos": 2,
+      "owners": [
+        "THEO"
+      ]
+    },
+    {
       "team": "Brisbane Heat",
       "p": 5,
       "w": 3,
@@ -376,7 +429,7 @@
         4,
         6
       ],
-      "pos": 2,
+      "pos": 3,
       "owners": [
         "ABIGAIL"
       ]
@@ -418,44 +471,10 @@
         2,
         4
       ],
-      "pos": 3,
+      "pos": 4,
       "owners": [
         "CORA"
       ]
-    },
-    {
-      "team": "Perth Scorchers",
-      "p": 3,
-      "w": 2,
-      "l": 1,
-      "t": 0,
-      "nr": 0,
-      "pts": 4,
-      "nrr": 0.7352750809061499,
-      "form": [
-        {
-          "code": "W",
-          "opp": "Melbourne Renegades",
-          "id": "37d90eef-5efa-4be7-9022-a3c6b1dc3de6"
-        },
-        {
-          "code": "W",
-          "opp": "Hobart Hurricanes",
-          "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f"
-        },
-        {
-          "code": "L",
-          "opp": "Melbourne Stars",
-          "id": "7938840e-ef01-4724-acbb-271c992160e9"
-        }
-      ],
-      "race": [
-        2,
-        4,
-        4
-      ],
-      "pos": 4,
-      "owners": []
     },
     {
       "team": "Adelaide Strikers",
@@ -538,46 +557,44 @@
       "owners": []
     },
     {
-      "team": "Sydney Thunder",
+      "team": "Perth Scorchers",
       "p": 4,
       "w": 2,
       "l": 2,
       "t": 0,
       "nr": 0,
       "pts": 4,
-      "nrr": -0.07386363636363669,
+      "nrr": -0.5752622377622378,
       "form": [
-        {
-          "code": "L",
-          "opp": "Adelaide Strikers",
-          "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515"
-        },
-        {
-          "code": "W",
-          "opp": "Sydney Sixers",
-          "id": "e6d01541-d989-4774-8bcd-7fd46eded483"
-        },
-        {
-          "code": "L",
-          "opp": "Adelaide Strikers",
-          "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08"
-        },
         {
           "code": "W",
           "opp": "Melbourne Renegades",
-          "id": "80718e75-246e-4bc0-a974-f7f27564031d"
+          "id": "37d90eef-5efa-4be7-9022-a3c6b1dc3de6"
+        },
+        {
+          "code": "W",
+          "opp": "Hobart Hurricanes",
+          "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f"
+        },
+        {
+          "code": "L",
+          "opp": "Melbourne Stars",
+          "id": "7938840e-ef01-4724-acbb-271c992160e9"
+        },
+        {
+          "code": "L",
+          "opp": "Sydney Thunder",
+          "id": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf"
         }
       ],
       "race": [
-        0,
         2,
-        2,
+        4,
+        4,
         4
       ],
       "pos": 7,
-      "owners": [
-        "THEO"
-      ]
+      "owners": []
     },
     {
       "team": "Hobart Hurricanes",
@@ -780,21 +797,21 @@
       }
     },
     "Perth Scorchers": {
-      "sixes": 14,
+      "sixes": 17,
       "topRuns": {
         "name": "Ashton Turner",
-        "r": 63,
-        "games": 2
+        "r": 103,
+        "games": 3
       },
       "topWickets": {
         "name": "Lance Morris",
-        "w": 6,
-        "r": 66,
-        "games": 2
+        "w": 8,
+        "r": 113,
+        "games": 3
       },
       "topSixes": {
-        "name": "Mitchell Marsh",
-        "sixes": 4
+        "name": "Ashton Turner",
+        "sixes": 6
       },
       "highest": {
         "r": 164,
@@ -840,20 +857,20 @@
       }
     },
     "Sydney Thunder": {
-      "sixes": 18,
+      "sixes": 23,
       "topRuns": {
         "name": "David Warner",
-        "r": 116,
-        "games": 3
+        "r": 135,
+        "games": 4
       },
       "topWickets": {
         "name": "Daniel Sams",
-        "w": 6,
-        "r": 105,
-        "games": 3
+        "w": 8,
+        "r": 124,
+        "games": 4
       },
       "topSixes": {
-        "name": "Daniel Sams",
+        "name": "Matthew Gilkes",
         "sixes": 5
       },
       "highest": {
@@ -863,8 +880,8 @@
       },
       "biggestWin": {
         "runs": {
-          "value": 35,
-          "vs": "Melbourne Renegades"
+          "value": 83,
+          "vs": "Perth Scorchers"
         },
         "wickets": null
       }
@@ -878,14 +895,14 @@
       "vs": "Sydney Sixers"
     },
     "lowestAllOut": {
-      "r": 130,
-      "team": "Hobart Hurricanes",
-      "vs": "Perth Scorchers"
+      "r": 112,
+      "team": "Perth Scorchers",
+      "vs": "Sydney Thunder"
     },
     "biggestWinRuns": {
-      "value": 62,
-      "team": "Melbourne Stars",
-      "vs": "Hobart Hurricanes"
+      "value": 83,
+      "team": "Sydney Thunder",
+      "vs": "Perth Scorchers"
     },
     "biggestWinWickets": {
       "value": 6,
@@ -915,21 +932,6 @@
     }
   },
   "upcoming": [
-    {
-      "id": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
-      "name": "Perth Scorchers vs Sydney Thunder, 17th Match, Big Bash League 2026-27",
-      "time": 1798618500000,
-      "venue": "Perth Stadium, Perth",
-      "teams": [
-        "Perth Scorchers",
-        "Sydney Thunder"
-      ],
-      "isFinal": false,
-      "status": "Match starts at Dec 30, 08:15 GMT",
-      "result": null,
-      "innings": [],
-      "familyDerby": false
-    },
     {
       "id": "880a7f9c-6325-41c3-ad82-24244526a560",
       "name": "Adelaide Strikers vs Melbourne Stars, 18th Match, Big Bash League 2026-27",
@@ -1094,9 +1096,55 @@
       "result": null,
       "innings": [],
       "familyDerby": false
+    },
+    {
+      "id": "0f9ef7b9-519e-4aab-93b4-cd1213ebc427",
+      "name": "Hobart Hurricanes vs Adelaide Strikers, 29th Match, Big Bash League 2026-27",
+      "time": 1799482500000,
+      "venue": "Aurora Stadium, Launceston",
+      "teams": [
+        "Hobart Hurricanes",
+        "Adelaide Strikers"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Jan 09, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
     }
   ],
   "results": [
+    {
+      "id": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+      "name": "Perth Scorchers vs Sydney Thunder, 17th Match, Big Bash League 2026-27",
+      "time": 1798618500000,
+      "venue": "Perth Stadium, Perth",
+      "teams": [
+        "Perth Scorchers",
+        "Sydney Thunder"
+      ],
+      "isFinal": false,
+      "status": "Sydney Thunder won by 83 runs",
+      "result": {
+        "type": "win",
+        "winner": "Sydney Thunder"
+      },
+      "innings": [
+        {
+          "team": "Sydney Thunder",
+          "r": 195,
+          "w": 7,
+          "overs": "20.0"
+        },
+        {
+          "team": "Perth Scorchers",
+          "r": 112,
+          "w": 10,
+          "overs": "16.4"
+        }
+      ],
+      "familyDerby": false
+    },
     {
       "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
       "name": "Hobart Hurricanes vs Melbourne Stars, 16th Match, Big Bash League 2026-27",
@@ -1375,37 +1423,6 @@
         }
       ],
       "familyDerby": true
-    },
-    {
-      "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f",
-      "name": "Perth Scorchers vs Hobart Hurricanes, 7th Match, Big Bash League 2026-27",
-      "time": 1797754500000,
-      "venue": "Perth Stadium, Perth",
-      "teams": [
-        "Perth Scorchers",
-        "Hobart Hurricanes"
-      ],
-      "isFinal": false,
-      "status": "Perth Scorchers won by 6 wkts",
-      "result": {
-        "type": "win",
-        "winner": "Perth Scorchers"
-      },
-      "innings": [
-        {
-          "team": "Hobart Hurricanes",
-          "r": 130,
-          "w": 10,
-          "overs": "18.4"
-        },
-        {
-          "team": "Perth Scorchers",
-          "r": 131,
-          "w": 4,
-          "overs": "14.0"
-        }
-      ],
-      "familyDerby": false
     }
   ]
 }

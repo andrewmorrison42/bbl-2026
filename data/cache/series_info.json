@@ -7,7 +7,7 @@
     "odi": 0,
     "t20": 44,
     "test": 0,
-    "squads": 0,
+    "squads": 8,
     "matches": 44
   },
   "matchList": [
@@ -37,7 +37,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -67,7 +67,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -97,7 +97,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -127,7 +127,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -157,7 +157,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -187,7 +187,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -217,7 +217,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -247,7 +247,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -302,7 +302,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -332,7 +332,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -362,7 +362,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -392,7 +392,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -422,7 +422,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -452,7 +452,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -482,7 +482,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -512,7 +512,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -542,7 +542,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -572,7 +572,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -602,7 +602,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -657,7 +657,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -687,7 +687,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -717,7 +717,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -772,7 +772,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -802,7 +802,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -832,7 +832,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -862,7 +862,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -892,7 +892,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -922,7 +922,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -952,7 +952,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -982,7 +982,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -1037,7 +1037,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -1067,7 +1067,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -1097,7 +1097,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -1127,7 +1127,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -1157,7 +1157,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -1187,7 +1187,7 @@
       ],
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -1195,7 +1195,7 @@
       "id": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
       "name": "Perth Scorchers vs Sydney Thunder, 17th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 30, 08:15 GMT",
+      "status": "Sydney Thunder won by 83 runs",
       "venue": "Perth Stadium, Perth",
       "date": "2026-12-30",
       "dateTimeGMT": "2026-12-30T08:15:00",
@@ -1215,11 +1215,11 @@
           "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "80718e75-246e-4bc0-a974-f7f27564031d",
@@ -1247,7 +1247,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -1277,7 +1277,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -1307,7 +1307,7 @@
       ],
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     }
