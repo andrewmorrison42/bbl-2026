@@ -165,7 +165,7 @@
       "id": "880a7f9c-6325-41c3-ad82-24244526a560",
       "name": "Adelaide Strikers vs Melbourne Stars, 18th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Dec 31, 08:15 GMT",
+      "status": "Adelaide Strikers won by 64 runs",
       "venue": "Adelaide Oval, Adelaide",
       "date": "2026-12-31",
       "dateTimeGMT": "2026-12-31T08:15:00",
@@ -185,11 +185,11 @@
           "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": true,
-      "matchStarted": false,
-      "matchEnded": false
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "7938840e-ef01-4724-acbb-271c992160e9",
