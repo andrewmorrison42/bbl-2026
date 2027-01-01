@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:30:44.195Z",
+  "generatedAt": "2027-01-01T11:30:13.250Z",
   "sample": false,
   "title": "Family BBL Tracker",
   "season": "2026-27",
@@ -52,7 +52,7 @@
     {
       "name": "GRETA",
       "team": "Melbourne Stars",
-      "pos": 3,
+      "pos": 4,
       "pts": 6,
       "w": 3,
       "l": 2,
@@ -143,7 +143,7 @@
           "Hobart Hurricanes"
         ],
         "isFinal": false,
-        "status": "Match starts at Jan 01, 08:15 GMT",
+        "status": "Brisbane Heat need 33 runs in 32 balls",
         "result": null,
         "innings": []
       }
@@ -151,7 +151,7 @@
     {
       "name": "ABIGAIL",
       "team": "Brisbane Heat",
-      "pos": 4,
+      "pos": 5,
       "pts": 6,
       "w": 3,
       "l": 2,
@@ -195,7 +195,7 @@
           "Hobart Hurricanes"
         ],
         "isFinal": false,
-        "status": "Match starts at Jan 01, 08:15 GMT",
+        "status": "Brisbane Heat need 33 runs in 32 balls",
         "result": null,
         "innings": []
       }
@@ -255,13 +255,13 @@
     {
       "name": "CORA",
       "team": "Sydney Sixers",
-      "pos": 5,
-      "pts": 4,
-      "w": 2,
+      "pos": 3,
+      "pts": 6,
+      "w": 3,
       "l": 2,
       "nr": 0,
-      "p": 4,
-      "nrr": 0.7532467532467546,
+      "p": 5,
+      "nrr": 0.608247422680412,
       "form": [
         {
           "code": "W",
@@ -282,19 +282,24 @@
           "code": "W",
           "opp": "Brisbane Heat",
           "id": "367da571-b359-46b1-a429-a22d10786eb4"
+        },
+        {
+          "code": "W",
+          "opp": "Melbourne Renegades",
+          "id": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c"
         }
       ],
       "next": {
-        "id": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c",
-        "name": "Melbourne Renegades vs Sydney Sixers, 19th Match, Big Bash League 2026-27",
-        "time": 1798779600000,
-        "venue": "Melbourne Cricket Ground, Melbourne",
+        "id": "011dfa9f-c03e-430d-8757-6b9ea077ecac",
+        "name": "Sydney Sixers vs Adelaide Strikers, 22nd Match, Big Bash League 2026-27",
+        "time": 1798964100000,
+        "venue": "Manuka Oval, Canberra",
         "teams": [
-          "Melbourne Renegades",
-          "Sydney Sixers"
+          "Sydney Sixers",
+          "Adelaide Strikers"
         ],
         "isFinal": false,
-        "status": "Match starts at Jan 01, 05:00 GMT",
+        "status": "Match starts at Jan 03, 08:15 GMT",
         "result": null,
         "innings": []
       }
@@ -396,6 +401,54 @@
       ]
     },
     {
+      "team": "Sydney Sixers",
+      "p": 5,
+      "w": 3,
+      "l": 2,
+      "t": 0,
+      "nr": 0,
+      "pts": 6,
+      "nrr": 0.608247422680412,
+      "form": [
+        {
+          "code": "W",
+          "opp": "Brisbane Heat",
+          "id": "e01f767b-f3d2-4b49-94f8-68e5eb2124e1"
+        },
+        {
+          "code": "L",
+          "opp": "Sydney Thunder",
+          "id": "e6d01541-d989-4774-8bcd-7fd46eded483"
+        },
+        {
+          "code": "L",
+          "opp": "Melbourne Renegades",
+          "id": "66ef04ef-3de0-45ac-b952-ea3adf2a1296"
+        },
+        {
+          "code": "W",
+          "opp": "Brisbane Heat",
+          "id": "367da571-b359-46b1-a429-a22d10786eb4"
+        },
+        {
+          "code": "W",
+          "opp": "Melbourne Renegades",
+          "id": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c"
+        }
+      ],
+      "race": [
+        2,
+        2,
+        2,
+        4,
+        6
+      ],
+      "pos": 3,
+      "owners": [
+        "CORA"
+      ]
+    },
+    {
       "team": "Melbourne Stars",
       "p": 5,
       "w": 3,
@@ -438,7 +491,7 @@
         6,
         6
       ],
-      "pos": 3,
+      "pos": 4,
       "owners": [
         "GRETA"
       ]
@@ -486,62 +539,20 @@
         4,
         6
       ],
-      "pos": 4,
+      "pos": 5,
       "owners": [
         "ABIGAIL"
       ]
     },
     {
-      "team": "Sydney Sixers",
-      "p": 4,
-      "w": 2,
-      "l": 2,
-      "t": 0,
-      "nr": 0,
-      "pts": 4,
-      "nrr": 0.7532467532467546,
-      "form": [
-        {
-          "code": "W",
-          "opp": "Brisbane Heat",
-          "id": "e01f767b-f3d2-4b49-94f8-68e5eb2124e1"
-        },
-        {
-          "code": "L",
-          "opp": "Sydney Thunder",
-          "id": "e6d01541-d989-4774-8bcd-7fd46eded483"
-        },
-        {
-          "code": "L",
-          "opp": "Melbourne Renegades",
-          "id": "66ef04ef-3de0-45ac-b952-ea3adf2a1296"
-        },
-        {
-          "code": "W",
-          "opp": "Brisbane Heat",
-          "id": "367da571-b359-46b1-a429-a22d10786eb4"
-        }
-      ],
-      "race": [
-        2,
-        2,
-        2,
-        4
-      ],
-      "pos": 5,
-      "owners": [
-        "CORA"
-      ]
-    },
-    {
       "team": "Melbourne Renegades",
-      "p": 4,
+      "p": 5,
       "w": 2,
-      "l": 2,
+      "l": 3,
       "t": 0,
       "nr": 0,
       "pts": 4,
-      "nrr": -0.04104784585408083,
+      "nrr": -0.04802604802604904,
       "form": [
         {
           "code": "L",
@@ -562,11 +573,17 @@
           "code": "L",
           "opp": "Sydney Thunder",
           "id": "80718e75-246e-4bc0-a974-f7f27564031d"
+        },
+        {
+          "code": "L",
+          "opp": "Sydney Sixers",
+          "id": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c"
         }
       ],
       "race": [
         0,
         2,
+        4,
         4,
         4
       ],
@@ -748,21 +765,21 @@
       "biggestWin": null
     },
     "Melbourne Renegades": {
-      "sixes": 30,
+      "sixes": 36,
       "topRuns": {
         "name": "Jake Fraser-McGurk",
-        "r": 208,
-        "games": 4
+        "r": 241,
+        "games": 5
       },
       "topWickets": {
-        "name": "Thomas Stewart Rogers",
+        "name": "Matt Hennig",
         "w": 6,
-        "r": 90,
-        "games": 3
+        "r": 115,
+        "games": 4
       },
       "topSixes": {
         "name": "Jake Fraser-McGurk",
-        "sixes": 18
+        "sixes": 20
       },
       "highest": {
         "r": 228,
@@ -844,21 +861,21 @@
       }
     },
     "Sydney Sixers": {
-      "sixes": 17,
+      "sixes": 22,
       "topRuns": {
         "name": "Josh Philippe",
-        "r": 122,
-        "games": 2
+        "r": 144,
+        "games": 3
       },
       "topWickets": {
         "name": "Ben Dwarshuis",
         "w": 7,
-        "r": 108,
-        "games": 3
+        "r": 124,
+        "games": 4
       },
       "topSixes": {
         "name": "Jack Edwards",
-        "sixes": 6
+        "sixes": 8
       },
       "highest": {
         "r": 225,
@@ -950,21 +967,6 @@
   },
   "upcoming": [
     {
-      "id": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c",
-      "name": "Melbourne Renegades vs Sydney Sixers, 19th Match, Big Bash League 2026-27",
-      "time": 1798779600000,
-      "venue": "Melbourne Cricket Ground, Melbourne",
-      "teams": [
-        "Melbourne Renegades",
-        "Sydney Sixers"
-      ],
-      "isFinal": false,
-      "status": "Match starts at Jan 01, 05:00 GMT",
-      "result": null,
-      "innings": [],
-      "familyDerby": false
-    },
-    {
       "id": "3372d83a-023e-4723-8b46-6978778cbe5d",
       "name": "Brisbane Heat vs Hobart Hurricanes, 20th Match, Big Bash League 2026-27",
       "time": 1798791300000,
@@ -974,7 +976,7 @@
         "Hobart Hurricanes"
       ],
       "isFinal": false,
-      "status": "Match starts at Jan 01, 08:15 GMT",
+      "status": "Brisbane Heat need 33 runs in 32 balls",
       "result": null,
       "innings": [],
       "familyDerby": true
@@ -1128,9 +1130,55 @@
       "result": null,
       "innings": [],
       "familyDerby": false
+    },
+    {
+      "id": "d3fc3326-569b-4885-889c-d8441dce3e2d",
+      "name": "Melbourne Renegades vs Brisbane Heat, 31st Match, Big Bash League 2026-27",
+      "time": 1799568900000,
+      "venue": "Junction Oval, Melbourne",
+      "teams": [
+        "Melbourne Renegades",
+        "Brisbane Heat"
+      ],
+      "isFinal": false,
+      "status": "Match starts at Jan 10, 08:15 GMT",
+      "result": null,
+      "innings": [],
+      "familyDerby": false
     }
   ],
   "results": [
+    {
+      "id": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c",
+      "name": "Melbourne Renegades vs Sydney Sixers, 19th Match, Big Bash League 2026-27",
+      "time": 1798779600000,
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "teams": [
+        "Melbourne Renegades",
+        "Sydney Sixers"
+      ],
+      "isFinal": false,
+      "status": "Sydney Sixers won by 1 run",
+      "result": {
+        "type": "win",
+        "winner": "Sydney Sixers"
+      },
+      "innings": [
+        {
+          "team": "Sydney Sixers",
+          "r": 164,
+          "w": 5,
+          "overs": "20.0"
+        },
+        {
+          "team": "Melbourne Renegades",
+          "r": 163,
+          "w": 9,
+          "overs": "20.0"
+        }
+      ],
+      "familyDerby": false
+    },
     {
       "id": "880a7f9c-6325-41c3-ad82-24244526a560",
       "name": "Adelaide Strikers vs Melbourne Stars, 18th Match, Big Bash League 2026-27",
@@ -1406,37 +1454,6 @@
           "r": 135,
           "w": 6,
           "overs": "17.4"
-        }
-      ],
-      "familyDerby": false
-    },
-    {
-      "id": "66ef04ef-3de0-45ac-b952-ea3adf2a1296",
-      "name": "Sydney Sixers vs Melbourne Renegades, 9th Match, Big Bash League 2026-27",
-      "time": 1797927300000,
-      "venue": "Sydney Cricket Ground, Sydney",
-      "teams": [
-        "Sydney Sixers",
-        "Melbourne Renegades"
-      ],
-      "isFinal": false,
-      "status": "Melbourne Renegades won by 25 runs",
-      "result": {
-        "type": "win",
-        "winner": "Melbourne Renegades"
-      },
-      "innings": [
-        {
-          "team": "Melbourne Renegades",
-          "r": 228,
-          "w": 9,
-          "overs": "20.0"
-        },
-        {
-          "team": "Sydney Sixers",
-          "r": 203,
-          "w": 8,
-          "overs": "20.0"
         }
       ],
       "familyDerby": false

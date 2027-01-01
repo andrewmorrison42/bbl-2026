@@ -400,7 +400,7 @@
       "id": "3372d83a-023e-4723-8b46-6978778cbe5d",
       "name": "Brisbane Heat vs Hobart Hurricanes, 20th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Jan 01, 08:15 GMT",
+      "status": "Brisbane Heat need 33 runs in 32 balls",
       "venue": "The Gabba, Brisbane",
       "date": "2027-01-01",
       "dateTimeGMT": "2027-01-01T08:15:00",
@@ -420,10 +420,10 @@
           "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": true,
-      "matchStarted": false,
+      "matchStarted": true,
       "matchEnded": false
     },
     {
@@ -840,7 +840,7 @@
       "id": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c",
       "name": "Melbourne Renegades vs Sydney Sixers, 19th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Jan 01, 05:00 GMT",
+      "status": "Sydney Sixers won by 1 run",
       "venue": "Melbourne Cricket Ground, Melbourne",
       "date": "2027-01-01",
       "dateTimeGMT": "2027-01-01T05:00:00",
@@ -860,11 +860,11 @@
           "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": true,
-      "matchStarted": false,
-      "matchEnded": false
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "367da571-b359-46b1-a429-a22d10786eb4",
