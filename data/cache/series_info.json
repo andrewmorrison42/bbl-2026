@@ -310,7 +310,7 @@
       "id": "17657884-8b49-4ea8-8f2e-5753451451ff",
       "name": "Sydney Thunder vs Perth Scorchers, 21st Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Match starts at Jan 02, 08:15 GMT",
+      "status": "Sydney Thunder won by 88 runs",
       "venue": "Sydney Showground Stadium, Sydney",
       "date": "2027-01-02",
       "dateTimeGMT": "2027-01-02T08:15:00",
@@ -330,11 +330,11 @@
           "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
         }
       ],
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": true,
-      "matchStarted": false,
-      "matchEnded": false
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "57a0fcf0-5216-4d0f-a305-5d081b36700b",
