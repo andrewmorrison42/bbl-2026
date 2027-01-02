@@ -400,7 +400,7 @@
       "id": "3372d83a-023e-4723-8b46-6978778cbe5d",
       "name": "Brisbane Heat vs Hobart Hurricanes, 20th Match, Big Bash League 2026-27",
       "matchType": "t20",
-      "status": "Brisbane Heat need 33 runs in 32 balls",
+      "status": "Brisbane Heat won by 8 wkts",
       "venue": "The Gabba, Brisbane",
       "date": "2027-01-01",
       "dateTimeGMT": "2027-01-01T08:15:00",
@@ -424,7 +424,7 @@
       "bbbEnabled": false,
       "hasSquad": true,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "ee538329-2f05-410b-8a82-6ae71f235f0a",
